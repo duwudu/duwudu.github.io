@@ -9,7 +9,8 @@ Ai Hao 的个人主页，纯静态多页站点，部署在 GitHub Pages。没有
 | `index.html` | 首页：Hero、精选项目、关于我、最新文章、荣誉速览、开源仓库 |
 | `projects.html` | 项目作品集：按分类筛选，入口通往项目详情 |
 | `project.html?slug=xxx` | 项目案例页：概览 / 使用介绍 / 技术文档（带目录）/ 案例展示（图片、视频） |
-| `blog.html` | 博客列表：置顶文章、标签筛选、关键词搜索 |
+| `blog.html` | 博客列表：CSDN 专栏入口横幅、置顶文章、标签筛选、关键词搜索 |
+| `csdn.html` | CSDN 专栏入口：全部 CSDN 笔记按 5 个系列编排，每篇附内容概括、要点与原文链接 |
 | `post.html?slug=xxx` | 文章页：Markdown 渲染、目录、阅读进度、图片灯箱、视频播放、上一篇/下一篇 |
 | `awards.html` | 荣誉与里程碑：按年度分组，证书图片可点击放大 |
 | `repos.html` | 开源仓库：实时读取 GitHub 公开仓库，接口不可用时回退本地快照 |
@@ -46,23 +47,30 @@ node server.mjs
 
 保存文章或项目后，对应的 `index.json` 会自动重建，不需要手动维护索引。
 
+## CSDN 专栏归档
+
+`content/posts/` 中有 15 篇来自 [CSDN 专栏](https://blog.csdn.net/2601_96565402) 的原文归档（slug 为英文短名，front matter 带 `CSDN` 标签），每篇末尾保留原文出处链接；正文图片已下载到 `assets/media/csdn/<articleId>/`，不依赖 CSDN 图床防盗链。
+
+`content/csdn.json` 是专栏入口页（`csdn.html`）的数据源：系列分组、每篇的概括（`summary`）、要点（`points`）、阅读数据与统计。想改写某篇的概括或调整系列归属，直接编辑这个 JSON 即可；调整后刷新 `csdn.html` 就能看到。CSDN 新写的文章按同样的方式转成 `content/posts/<slug>.md` 并在 `csdn.json` 登记即可。
+
 ## 内容与目录结构
 
 ```text
-├── index.html  projects.html  project.html  blog.html  post.html
+├── index.html  projects.html  project.html  blog.html  csdn.html  post.html
 ├── awards.html  repos.html  resume.html  editor.html
 ├── assets/
 │   ├── css/{style.css, editor.css}
 │   ├── js/{site.js, markdown.js, github.js, editor.js}
-│   ├── js/pages/{home, projects, project, blog, post, awards, repos, resume}.js
+│   ├── js/pages/{home, projects, project, blog, csdn, post, awards, repos, resume}.js
 │   ├── img/{avatar.svg, favicon.svg, covers/, cases/}
-│   └── media/
+│   └── media/{…, csdn/<articleId>/}
 ├── content/
 │   ├── site.json      站点信息
 │   ├── profile.json   个人资料、Hero、技能
 │   ├── resume.json    简历（简介、经历、教育、语言）
 │   ├── awards.json    荣誉与里程碑
 │   ├── repos.json     GitHub 仓库本地快照（接口失败时兜底）
+│   ├── csdn.json      CSDN 专栏入口数据（系列、概括、要点、统计）
 │   ├── posts/*.md     文章（YAML 风格 front matter + Markdown 正文）
 │   ├── posts/index.json      自动生成的索引
 │   ├── projects/*.json       项目完整内容

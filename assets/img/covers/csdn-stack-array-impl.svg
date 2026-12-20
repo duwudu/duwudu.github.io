@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="栈入门：后进先出、常用方法、数组扩容与括号匹配">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12392b"/>
+      <stop offset="1" stop-color="#1f6a50"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#f1f6e9" opacity="0.16"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d7f26a" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#d7f26a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#dots)"/>
+  <circle cx="918" cy="392" r="420" fill="url(#glow)"/>
+
+  <!-- 右侧 glyph 装饰 -->
+  <circle cx="918" cy="392" r="292" fill="#0b241b" opacity="0.30"/>
+  <circle cx="918" cy="392" r="292" fill="none" stroke="#d7f26a" stroke-width="2" opacity="0.55"/>
+  <circle cx="918" cy="392" r="228" fill="none" stroke="#d7f26a" stroke-width="2" stroke-dasharray="3 13" opacity="0.75"/>
+  <circle cx="918" cy="392" r="292" fill="none" stroke="#d7f26a" stroke-width="10" stroke-dasharray="46 300" stroke-linecap="round" opacity="0.9" transform="rotate(-118 918 392)"/>
+  <text x="918" y="500" text-anchor="middle" font-family="'Inter','PingFang SC','Microsoft YaHei','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="292" font-weight="900" fill="#d7f26a" letter-spacing="-8">栈</text>
+
+  <!-- 顶部信息 -->
+  <g font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" fill="#f1f6e9">
+    <text x="76" y="88" font-size="21" letter-spacing="4.5" opacity="0.86">CSDN NOTES · 09 / 15</text>
+    <text x="1124" y="88" text-anchor="end" font-size="19" letter-spacing="3.5" opacity="0.62">DATA STRUCTURES</text>
+  </g>
+  <rect x="76" y="112" width="112" height="4" fill="#d7f26a"/>
+  <line x1="212" y1="114" x2="1124" y2="114" stroke="#f1f6e9" stroke-width="1" opacity="0.22"/>
+
+  <!-- 左下标题 -->
+  <text x="76" y="512" font-family="'Inter','PingFang SC','Microsoft YaHei','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="700" fill="#b9d4c4" letter-spacing="2">手写数据结构</text>
+  <text x="72" y="606" font-family="'Inter','PingFang SC','Microsoft YaHei','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="78" font-weight="900" fill="#f1f6e9" letter-spacing="-2">栈</text>
+
+  <!-- 底部元信息 -->
+  <g font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="19" fill="#f1f6e9" opacity="0.72">
+    <text x="76" y="690">2026.11.28 · 159 VIEWS</text>
+    <text x="1124" y="690" text-anchor="end">AI HAO / CSDN</text>
+  </g>
+  <circle cx="466" cy="684" r="4" fill="#d7f26a"/>
+</svg>

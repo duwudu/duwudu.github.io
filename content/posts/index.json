@@ -31,6 +31,84 @@
     "readingTime": 5
   },
   {
+    "slug": "tcp-socket-message-boundary",
+    "title": "从单向到群聊：TCP Socket 消息边界与并发编程",
+    "date": "2026-12-16",
+    "updated": "",
+    "tags": [
+      "CSDN",
+      "网络"
+    ],
+    "cover": "assets/img/covers/csdn-tcp-socket-message-boundary.svg",
+    "excerpt": "从计算机网络分层和「TCP 是字节流，不是消息流」讲起，用 v0 单向发送、v1 双向收发、v2 多客户端群聊三版代码迭代，把 Socket 编程里最绕的消息边界、读不满、并发写与断线清理一次讲清。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 5
+  },
+  {
+    "slug": "infix-expression-two-stacks",
+    "title": "【头歌】栈求中缀表达式：双栈算符优先与小数解析（C++实现）",
+    "date": "2026-12-02",
+    "updated": "",
+    "tags": [
+      "CSDN",
+      "数据结构"
+    ],
+    "cover": "assets/img/covers/csdn-infix-expression-two-stacks.svg",
+    "excerpt": "头歌平台一道 C++ 数据结构题的完整解题记录：不把中缀表达式转成后缀，直接用「操作数栈 + 运算符栈」边扫描边计算，支持 double 小数与运算符优先级比较。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 2
+  },
+  {
+    "slug": "spring-boot-project-setup",
+    "title": "Spring Boot项目搭建：依赖选择、MySQL数据源配置与建表注册演示",
+    "date": "2026-11-30",
+    "updated": "",
+    "tags": [
+      "CSDN",
+      "前端",
+      "spring boot",
+      "后端"
+    ],
+    "cover": "assets/img/covers/csdn-spring-boot-project-setup.svg",
+    "excerpt": "一次从零跑通 Spring Boot 的图文记录：在 IDEA 里新建项目，勾选 Spring Web、MySQL Driver、Lombok、DevTools 四个依赖，配好 MySQL 数据源，建一张自增 id 的用户表，最后把前端页面放进 static 演示注册入库。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 2
+  },
+  {
+    "slug": "set-hash-set-impl",
+    "title": "集合：去重无序、主要方法、HashSet/TreeSet与手写哈希集合实现",
+    "date": "2026-11-28",
+    "updated": "",
+    "tags": [
+      "CSDN",
+      "数据结构"
+    ],
+    "cover": "assets/img/covers/csdn-set-hash-set-impl.svg",
+    "excerpt": "先用一句话记住集合「元素唯一、无序」，再对比 HashSet（哈希表）与 TreeSet（二叉树，可排序、可范围查找），最后动手写一个哈希集合：动态数组加取模定位桶。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 1
+  },
+  {
+    "slug": "stack-array-impl",
+    "title": "栈入门：后进先出、常用方法、数组扩容与括号匹配",
+    "date": "2026-11-28",
+    "updated": "",
+    "tags": [
+      "CSDN",
+      "数据结构",
+      "java"
+    ],
+    "cover": "assets/img/covers/csdn-stack-array-impl.svg",
+    "excerpt": "用数组实现一个后进先出的栈：构造函数与 push、pop、peek、isEmpty 逐个补齐，重点拆解扩容的「新建—复制—替换引用」，最后用括号匹配验证它的实际用途。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 1
+  },
+  {
     "slug": "v6-iteration-notes",
     "title": "解馋罐头 v6 复盘：四个细节，把体验拉回正轨",
     "date": "2026-11-13",
@@ -77,5 +155,162 @@
     "pinned": false,
     "draft": false,
     "readingTime": 3
+  },
+  {
+    "slug": "java-thread-parallel-coordinate",
+    "title": "多线程并行与协同：流水线分工、volatile可见性、标志位与join阻塞",
+    "date": "2026-10-30",
+    "updated": "",
+    "tags": [
+      "CSDN",
+      "java",
+      "jvm",
+      "开发语言"
+    ],
+    "cover": "assets/img/covers/csdn-java-thread-parallel-coordinate.svg",
+    "excerpt": "把多线程从「会创建」推进到「会调度」：用流水线类比讲并行思想，用 volatile 解决线程间的可见性问题，再聊动态增减线程、数据切片分工，以及标志位、sleep / wait、join 等协同方式。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 2
+  },
+  {
+    "slug": "java-thread-basics",
+    "title": "Java多线程基础：Thread/Runnable实现、synchronized线程安全与join等待",
+    "date": "2026-10-21",
+    "updated": "",
+    "tags": [
+      "CSDN",
+      "java",
+      "jvm",
+      "开发语言"
+    ],
+    "cover": "assets/img/covers/csdn-java-thread-basics.svg",
+    "excerpt": "多线程第一课：先分清进程与线程，再分别用继承 Thread 和实现 Runnable 两种方式启动线程；随后用「多个线程改同一份数据」引出竞态问题，并用 synchronized 与 join 给出解法。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 2
+  },
+  {
+    "slug": "linked-list-node-ops",
+    "title": "链表：节点结构、增删插查与头尾指针操作",
+    "date": "2026-10-09",
+    "updated": "",
+    "tags": [
+      "CSDN",
+      "数据结构",
+      "链表"
+    ],
+    "cover": "assets/img/covers/csdn-linked-list-node-ops.svg",
+    "excerpt": "换一种存储结构再来一遍线性表：节点由「数据 + 指向下一个节点的指针」组成，依靠指向头尾的指针完成增删插查，也在代码里踩出了头节点、尾节点容易被漏掉的边界问题。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 1
+  },
+  {
+    "slug": "seq-list-array-list",
+    "title": "顺序表：数组实现线性表的增删改查、扩容与泛型",
+    "date": "2026-10-04",
+    "updated": "",
+    "tags": [
+      "CSDN",
+      "数据结构"
+    ],
+    "cover": "assets/img/covers/csdn-seq-list-array-list.svg",
+    "excerpt": "用数组手写一个线性表：定义属性与构造函数，逐个实现增删改查和扩容，并理解 Java 泛型如何让这个「自己写的数组」装得下任意类型的数据。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 1
+  },
+  {
+    "slug": "gobang-ai-scoring",
+    "title": "五子棋AI：八方向权重计算、HashMap连子评分与空位处理",
+    "date": "2026-09-29",
+    "updated": "",
+    "tags": [
+      "CSDN",
+      "人工智能",
+      "算法"
+    ],
+    "cover": "assets/img/covers/csdn-gobang-ai-scoring.svg",
+    "excerpt": "给五子棋装上对手：AI 用 HashMap 给空位打分，沿八个方向统计同色连子并按权重挑出最优落点；还专门处理了「中间空一格」的连子，避免把 101110 误判成普通二连。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 1
+  },
+  {
+    "slug": "gobang-refactor-chess-utils",
+    "title": "五子棋重构：ChessUtils抽离棋盘逻辑与职责分离",
+    "date": "2026-09-29",
+    "updated": "",
+    "tags": [
+      "CSDN",
+      "重构"
+    ],
+    "cover": "assets/img/covers/csdn-gobang-refactor-chess-utils.svg",
+    "excerpt": "五子棋做完后的第一次「收拾屋子」：把散落在监听器里的棋盘状态、落子、悔棋、胜负判断与 AI 调用抽进 ChessUtils，让监听器只管监听、窗体只管绘制、AI 只管计算。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 1
+  },
+  {
+    "slug": "gobang-controls-win-check",
+    "title": "五子棋对局优化：按钮控制、对局设置与四方向胜负判断",
+    "date": "2026-09-12",
+    "updated": "",
+    "tags": [
+      "CSDN",
+      "java"
+    ],
+    "cover": "assets/img/covers/csdn-gobang-controls-win-check.svg",
+    "excerpt": "给五子棋补上「对局感」：用按钮控制悔棋与开始新对局、用单选按钮设置执子颜色，并在最后一手落点处沿横、竖、两条斜线双向计数来判断胜负。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 1
+  },
+  {
+    "slug": "gobang-mouse-place-piece",
+    "title": "五子棋落子：鼠标监听、坐标矫正、重复判定、重绘与悔棋",
+    "date": "2026-09-10",
+    "updated": "",
+    "tags": [
+      "CSDN",
+      "java"
+    ],
+    "cover": "assets/img/covers/csdn-gobang-mouse-place-piece.svg",
+    "excerpt": "让棋盘真正「能下棋」的一步：用 MouseListener 捕获点击，把像素坐标矫正到最近的交叉点，再加上黑白轮流、越界与重复落子判定，并实现重绘和右键悔棋。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 1
+  },
+  {
+    "slug": "swing-graphics-board",
+    "title": "Swing绘图：Graphics绘制、paint重绘与五子棋/象棋棋盘",
+    "date": "2026-09-07",
+    "updated": "",
+    "tags": [
+      "CSDN",
+      "java"
+    ],
+    "cover": "assets/img/covers/csdn-swing-graphics-board.svg",
+    "excerpt": "从 Graphics 图形类与继承讲起，动手在窗体上画五子棋棋盘；顺手踩了一个经典坑——为什么拖动窗口图形就消失，以及如何继承 Frame 重写刷新方法把棋盘留住。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 2
+  },
+  {
+    "slug": "swing-gui-basics",
+    "title": "Swing GUI入门：UI组成、常用组件、布局与按钮监听",
+    "date": "2026-08-31",
+    "updated": "",
+    "tags": [
+      "CSDN",
+      "java",
+      "开发语言"
+    ],
+    "cover": "assets/img/covers/csdn-swing-gui-basics.svg",
+    "excerpt": "Swing 桌面开发的起步笔记：先拆清一个界面由「可视化组件、元素规则、内容」三部分组成，再沿着创建窗体、添加组件、注册按钮监听的标准步骤跑通第一个可交互窗口。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 2
   }
 ]

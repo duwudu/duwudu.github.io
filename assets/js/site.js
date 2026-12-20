@@ -8,6 +8,7 @@
     { id: 'home', label: '首页', href: 'index.html' },
     { id: 'projects', label: '项目', href: 'projects.html' },
     { id: 'blog', label: '博客', href: 'blog.html' },
+    { id: 'csdn', label: '专栏', href: 'csdn.html' },
     { id: 'awards', label: '荣誉', href: 'awards.html' },
     { id: 'repos', label: '仓库', href: 'repos.html' },
     { id: 'resume', label: '简历', href: 'resume.html' }

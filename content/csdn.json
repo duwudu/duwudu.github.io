@@ -1,0 +1,881 @@
+{
+  "platform": "CSDN",
+  "profileUrl": "https://blog.csdn.net/2601_96565402",
+  "userId": "2601_96565402",
+  "author": "Ai Hao",
+  "importedAt": "2026-12-20",
+  "stats": {
+    "articles": 15,
+    "series": 5,
+    "views": 2634,
+    "digg": 28,
+    "collect": 56,
+    "chars": 7025,
+    "minutes": 23,
+    "words": 25.68
+  },
+  "series": [
+    {
+      "id": "swing-gobang",
+      "name": "Swing 五子棋实战",
+      "en": "SWING GOBANG",
+      "desc": "从 Swing 界面与 Graphics 绘图起步，一步步把五子棋做出来：鼠标落子、按钮与胜负判断、AI 评分，最后做一次职责抽离的重构。",
+      "count": 6,
+      "views": 1035,
+      "chars": 2447,
+      "minutes": 8,
+      "articles": [
+        {
+          "no": "01",
+          "slug": "swing-gui-basics",
+          "articleId": 164229887,
+          "title": "Swing GUI入门：UI组成、常用组件、布局与按钮监听",
+          "date": "2026-08-31",
+          "tags": [
+            "java",
+            "开发语言"
+          ],
+          "cover": "assets/img/covers/csdn-swing-gui-basics.svg",
+          "coverTitle": "Swing GUI 入门",
+          "glyph": "窗",
+          "summary": "Swing 桌面开发的起步笔记：先拆清一个界面由「可视化组件、元素规则、内容」三部分组成，再沿着创建窗体、添加组件、注册按钮监听的标准步骤跑通第一个可交互窗口。",
+          "points": [
+            "界面三要素：组件（窗体 / 按钮 / 文本框）、样式规则与内容",
+            "java.awt 与 javax.swing 里常用的包和类各管什么",
+            "七步开发流程，以及图片过大时用 getScaledInstance 缩放"
+          ],
+          "readMinutes": 2,
+          "chars": 559,
+          "views": 360,
+          "digg": 6,
+          "collect": 4,
+          "url": "https://blog.csdn.net/2601_96565402/article/details/164229887",
+          "seriesId": "swing-gobang"
+        },
+        {
+          "no": "02",
+          "slug": "swing-graphics-board",
+          "articleId": 164481603,
+          "title": "Swing绘图：Graphics绘制、paint重绘与五子棋/象棋棋盘",
+          "date": "2026-09-07",
+          "tags": [
+            "java"
+          ],
+          "cover": "assets/img/covers/csdn-swing-graphics-board.svg",
+          "coverTitle": "Graphics 绘图",
+          "glyph": "绘",
+          "summary": "从 Graphics 图形类与继承讲起，动手在窗体上画五子棋棋盘；顺手踩了一个经典坑——为什么拖动窗口图形就消失，以及如何继承 Frame 重写刷新方法把棋盘留住。",
+          "points": [
+            "Graphics 的获取时机：窗体可视化之后才拿得到",
+            "用直线、矩形、圆和背景图画出五子棋 / 象棋棋盘",
+            "拖动窗口图形消失的原因，以及重写 paint 的解决办法"
+          ],
+          "readMinutes": 2,
+          "chars": 499,
+          "views": 166,
+          "digg": 7,
+          "collect": 6,
+          "url": "https://blog.csdn.net/2601_96565402/article/details/164481603",
+          "seriesId": "swing-gobang"
+        },
+        {
+          "no": "03",
+          "slug": "gobang-mouse-place-piece",
+          "articleId": 164810382,
+          "title": "五子棋落子：鼠标监听、坐标矫正、重复判定、重绘与悔棋",
+          "date": "2026-09-10",
+          "tags": [
+            "java"
+          ],
+          "cover": "assets/img/covers/csdn-gobang-mouse-place-piece.svg",
+          "coverTitle": "鼠标落子",
+          "glyph": "落",
+          "summary": "让棋盘真正「能下棋」的一步：用 MouseListener 捕获点击，把像素坐标矫正到最近的交叉点，再加上黑白轮流、越界与重复落子判定，并实现重绘和右键悔棋。",
+          "points": [
+            "坐标矫正：点击位置除以格子长度取整，对齐到交叉点",
+            "用数组保存棋子，重绘时遍历数组保证棋子不消失",
+            "右键悔棋：删掉最后一颗棋子、回退颜色并重新绘制"
+          ],
+          "readMinutes": 1,
+          "chars": 396,
+          "views": 67,
+          "digg": 0,
+          "collect": 4,
+          "url": "https://blog.csdn.net/2601_96565402/article/details/164810382",
+          "seriesId": "swing-gobang"
+        },
+        {
+          "no": "04",
+          "slug": "gobang-controls-win-check",
+          "articleId": 165120507,
+          "title": "五子棋对局优化：按钮控制、对局设置与四方向胜负判断",
+          "date": "2026-09-12",
+          "tags": [
+            "java"
+          ],
+          "cover": "assets/img/covers/csdn-gobang-controls-win-check.svg",
+          "coverTitle": "对局与胜负",
+          "glyph": "局",
+          "summary": "给五子棋补上「对局感」：用按钮控制悔棋与开始新对局、用单选按钮设置执子颜色，并在最后一手落点处沿横、竖、两条斜线双向计数来判断胜负。",
+          "points": [
+            "ActionListener 配合 getSource() 区分按钮，处理悔棋与对局设置",
+            "单选按钮放进 ButtonGroup 实现互斥选择",
+            "从最后一颗棋子落点沿四个方向两端计数，越过棋盘即停止"
+          ],
+          "readMinutes": 1,
+          "chars": 254,
+          "views": 159,
+          "digg": 1,
+          "collect": 3,
+          "url": "https://blog.csdn.net/2601_96565402/article/details/165120507",
+          "seriesId": "swing-gobang"
+        },
+        {
+          "no": "05",
+          "slug": "gobang-ai-scoring",
+          "articleId": 166642510,
+          "title": "五子棋AI：八方向权重计算、HashMap连子评分与空位处理",
+          "date": "2026-09-29",
+          "tags": [
+            "人工智能",
+            "算法"
+          ],
+          "cover": "assets/img/covers/csdn-gobang-ai-scoring.svg",
+          "coverTitle": "AI 连子评分",
+          "glyph": "智",
+          "summary": "给五子棋装上对手：AI 用 HashMap 给空位打分，沿八个方向统计同色连子并按权重挑出最优落点；还专门处理了「中间空一格」的连子，避免把 101110 误判成普通二连。",
+          "points": [
+            "八个方向逻辑相同，提炼出 buildLine 后代码量大幅减少",
+            "连子权重：不同长度与两端封堵情况对应不同分值",
+            "空位两侧连子：先正向再反向拼成整条线，再做评分"
+          ],
+          "readMinutes": 1,
+          "chars": 352,
+          "views": 109,
+          "digg": 1,
+          "collect": 1,
+          "url": "https://blog.csdn.net/2601_96565402/article/details/166642510",
+          "seriesId": "swing-gobang"
+        },
+        {
+          "no": "06",
+          "slug": "gobang-refactor-chess-utils",
+          "articleId": 166844613,
+          "title": "五子棋重构：ChessUtils抽离棋盘逻辑与职责分离",
+          "date": "2026-09-29",
+          "tags": [
+            "重构"
+          ],
+          "cover": "assets/img/covers/csdn-gobang-refactor-chess-utils.svg",
+          "coverTitle": "抽离与重构",
+          "glyph": "构",
+          "summary": "五子棋做完后的第一次「收拾屋子」：把散落在监听器里的棋盘状态、落子、悔棋、胜负判断与 AI 调用抽进 ChessUtils，让监听器只管监听、窗体只管绘制、AI 只管计算。",
+          "points": [
+            "重构前：GoListener 同时管事件、坐标、数据、绘制、胜负与 AI",
+            "重构后：ChessUtils 成为棋盘唯一入口，MyFrame / GoBangUI 都调它",
+            "收益：调用者只关心参数、职责单一，改 bug 时知道去哪找"
+          ],
+          "readMinutes": 1,
+          "chars": 387,
+          "views": 174,
+          "digg": 0,
+          "collect": 5,
+          "url": "https://blog.csdn.net/2601_96565402/article/details/166844613",
+          "seriesId": "swing-gobang"
+        }
+      ]
+    },
+    {
+      "id": "data-structures",
+      "name": "手写数据结构",
+      "en": "DATA STRUCTURES",
+      "desc": "用 Java 从零实现顺序表、链表、栈与集合，再借一道 C++ 头歌题把双栈求值用起来——重点都落在「数组怎么扩容、指针怎么挪」这些亲手写一遍才明白的细节上。",
+      "count": 5,
+      "views": 786,
+      "chars": 1598,
+      "minutes": 5,
+      "articles": [
+        {
+          "no": "07",
+          "slug": "seq-list-array-list",
+          "articleId": 167032801,
+          "title": "顺序表：数组实现线性表的增删改查、扩容与泛型",
+          "date": "2026-10-04",
+          "tags": [
+            "数据结构"
+          ],
+          "cover": "assets/img/covers/csdn-seq-list-array-list.svg",
+          "coverTitle": "顺序表",
+          "glyph": "表",
+          "summary": "用数组手写一个线性表：定义属性与构造函数，逐个实现增删改查和扩容，并理解 Java 泛型如何让这个「自己写的数组」装得下任意类型的数据。",
+          "points": [
+            "顺序表的三个属性：元素数组、元素个数、数组长度",
+            "插入 / 删除要后移或前移元素，尾部追加前先考虑扩容",
+            "泛型 MyList<E>：创建对象时必须指定具体类型，否则默认 Object"
+          ],
+          "readMinutes": 1,
+          "chars": 403,
+          "views": 211,
+          "digg": 0,
+          "collect": 4,
+          "url": "https://blog.csdn.net/2601_96565402/article/details/167032801",
+          "seriesId": "data-structures"
+        },
+        {
+          "no": "08",
+          "slug": "linked-list-node-ops",
+          "articleId": 167174892,
+          "title": "链表：节点结构、增删插查与头尾指针操作",
+          "date": "2026-10-09",
+          "tags": [
+            "数据结构",
+            "链表"
+          ],
+          "cover": "assets/img/covers/csdn-linked-list-node-ops.svg",
+          "coverTitle": "链表",
+          "glyph": "链",
+          "summary": "换一种存储结构再来一遍线性表：节点由「数据 + 指向下一个节点的指针」组成，依靠指向头尾的指针完成增删插查，也在代码里踩出了头节点、尾节点容易被漏掉的边界问题。",
+          "points": [
+            "节点结构，以及 head / last 指针——它们不是头尾节点本身",
+            "remove 找前驱改 next；insert 必须先遍历到索引位置",
+            "contains 的遍历边界：只判断 temp.next 会漏掉头节点和尾节点"
+          ],
+          "readMinutes": 1,
+          "chars": 357,
+          "views": 154,
+          "digg": 2,
+          "collect": 2,
+          "url": "https://blog.csdn.net/2601_96565402/article/details/167174892",
+          "seriesId": "data-structures"
+        },
+        {
+          "no": "09",
+          "slug": "stack-array-impl",
+          "articleId": 171552709,
+          "title": "栈入门：后进先出、常用方法、数组扩容与括号匹配",
+          "date": "2026-11-28",
+          "tags": [
+            "数据结构",
+            "java"
+          ],
+          "cover": "assets/img/covers/csdn-stack-array-impl.svg",
+          "coverTitle": "栈",
+          "glyph": "栈",
+          "summary": "用数组实现一个后进先出的栈：构造函数与 push、pop、peek、isEmpty 逐个补齐，重点拆解扩容的「新建—复制—替换引用」，最后用括号匹配验证它的实际用途。",
+          "points": [
+            "LIFO：最后压入栈的元素最先被弹出",
+            "扩容三步：新建目标容量的数组、把元素复制过去、替换引用",
+            "括号匹配：越靠后的左括号，越先被之后遇到的右括号消掉"
+          ],
+          "readMinutes": 1,
+          "chars": 209,
+          "views": 159,
+          "digg": 0,
+          "collect": 5,
+          "url": "https://blog.csdn.net/2601_96565402/article/details/171552709",
+          "seriesId": "data-structures"
+        },
+        {
+          "no": "10",
+          "slug": "set-hash-set-impl",
+          "articleId": 171554192,
+          "title": "集合：去重无序、主要方法、HashSet/TreeSet与手写哈希集合实现",
+          "date": "2026-11-28",
+          "tags": [
+            "数据结构"
+          ],
+          "cover": "assets/img/covers/csdn-set-hash-set-impl.svg",
+          "coverTitle": "集合与哈希",
+          "glyph": "集",
+          "summary": "先用一句话记住集合「元素唯一、无序」，再对比 HashSet（哈希表）与 TreeSet（二叉树，可排序、可范围查找），最后动手写一个哈希集合：动态数组加取模定位桶。",
+          "points": [
+            "常用方法：add（重复元素添加失败）、remove、contains、getSize 等",
+            "哈希集合的结构：取模后同余的元素放进同一条动态数组",
+            "常见应用：去重、判存在、求交集并集、查重"
+          ],
+          "readMinutes": 1,
+          "chars": 181,
+          "views": 114,
+          "digg": 1,
+          "collect": 3,
+          "url": "https://blog.csdn.net/2601_96565402/article/details/171554192",
+          "seriesId": "data-structures"
+        },
+        {
+          "no": "11",
+          "slug": "infix-expression-two-stacks",
+          "articleId": 171767995,
+          "title": "【头歌】栈求中缀表达式：双栈算符优先与小数解析（C++实现）",
+          "date": "2026-12-02",
+          "tags": [
+            "数据结构"
+          ],
+          "cover": "assets/img/covers/csdn-infix-expression-two-stacks.svg",
+          "coverTitle": "双栈求表达式",
+          "glyph": "式",
+          "summary": "头歌平台一道 C++ 数据结构题的完整解题记录：不把中缀表达式转成后缀，直接用「操作数栈 + 运算符栈」边扫描边计算，支持 double 小数与运算符优先级比较。",
+          "points": [
+            "扫到数字：一次性读完整个浮点数，压入操作数栈",
+            "扫到运算符：与栈顶比优先级，高的先算、低的入栈，遇右括号弹出到左括号",
+            "表达式以「=」结束，结果统一保留两位小数输出"
+          ],
+          "readMinutes": 1,
+          "chars": 448,
+          "views": 148,
+          "digg": 5,
+          "collect": 4,
+          "url": "https://blog.csdn.net/2601_96565402/article/details/171767995",
+          "seriesId": "data-structures"
+        }
+      ]
+    },
+    {
+      "id": "java-concurrency",
+      "name": "Java 并发入门",
+      "en": "JAVA CONCURRENCY",
+      "desc": "从进程与线程、Thread / Runnable、synchronized 与 join 这些地基出发，再谈流水线分工、volatile 可见性、标志位与阻塞协同。",
+      "count": 2,
+      "views": 432,
+      "chars": 1073,
+      "minutes": 4,
+      "articles": [
+        {
+          "no": "12",
+          "slug": "java-thread-basics",
+          "articleId": 168644632,
+          "title": "Java多线程基础：Thread/Runnable实现、synchronized线程安全与join等待",
+          "date": "2026-10-21",
+          "tags": [
+            "java",
+            "jvm",
+            "开发语言"
+          ],
+          "cover": "assets/img/covers/csdn-java-thread-basics.svg",
+          "coverTitle": "多线程基础",
+          "glyph": "线",
+          "summary": "多线程第一课：先分清进程与线程，再分别用继承 Thread 和实现 Runnable 两种方式启动线程；随后用「多个线程改同一份数据」引出竞态问题，并用 synchronized 与 join 给出解法。",
+          "points": [
+            "Thread 继承 vs Runnable 实现：后者要包进 Thread 对象再 start",
+            "线程启动后交替执行，run 方法的结束顺序并不可控",
+            "共享数据的「读-改-写」会读到旧值；synchronized 要锁同一个对象，join 用来等待线程结束"
+          ],
+          "readMinutes": 2,
+          "chars": 464,
+          "views": 212,
+          "digg": 0,
+          "collect": 2,
+          "url": "https://blog.csdn.net/2601_96565402/article/details/168644632",
+          "seriesId": "java-concurrency"
+        },
+        {
+          "no": "13",
+          "slug": "java-thread-parallel-coordinate",
+          "articleId": 169561703,
+          "title": "多线程并行与协同：流水线分工、volatile可见性、标志位与join阻塞",
+          "date": "2026-10-30",
+          "tags": [
+            "java",
+            "jvm",
+            "开发语言"
+          ],
+          "cover": "assets/img/covers/csdn-java-thread-parallel-coordinate.svg",
+          "coverTitle": "并行与协同",
+          "glyph": "并",
+          "summary": "把多线程从「会创建」推进到「会调度」：用流水线类比讲并行思想，用 volatile 解决线程间的可见性问题，再聊动态增减线程、数据切片分工，以及标志位、sleep / wait、join 等协同方式。",
+          "points": [
+            "并行拆分：找出可独立并行的工序，比如游戏的输入 / 绘制 / 逻辑三线程",
+            "volatile 保证写操作立即刷回主内存、读操作拿到最新值，避免死等",
+            "分工（动态线程、数据切片）与协同（标志位、阻塞等待）"
+          ],
+          "readMinutes": 2,
+          "chars": 609,
+          "views": 220,
+          "digg": 0,
+          "collect": 4,
+          "url": "https://blog.csdn.net/2601_96565402/article/details/169561703",
+          "seriesId": "java-concurrency"
+        }
+      ]
+    },
+    {
+      "id": "spring-boot",
+      "name": "Spring Boot 起步",
+      "en": "SPRING BOOT",
+      "desc": "以一次完整的项目搭建为例：从 IDEA 新建项目、勾选依赖、配置 MySQL 数据源，到建表并跑通第一个注册演示。",
+      "count": 1,
+      "views": 200,
+      "chars": 430,
+      "minutes": 1,
+      "articles": [
+        {
+          "no": "14",
+          "slug": "spring-boot-project-setup",
+          "articleId": 171668496,
+          "title": "Spring Boot项目搭建：依赖选择、MySQL数据源配置与建表注册演示",
+          "date": "2026-11-30",
+          "tags": [
+            "前端",
+            "spring boot",
+            "后端"
+          ],
+          "cover": "assets/img/covers/csdn-spring-boot-project-setup.svg",
+          "coverTitle": "Spring Boot 起步",
+          "glyph": "启",
+          "summary": "一次从零跑通 Spring Boot 的图文记录：在 IDEA 里新建项目，勾选 Spring Web、MySQL Driver、Lombok、DevTools 四个依赖，配好 MySQL 数据源，建一张自增 id 的用户表，最后把前端页面放进 static 演示注册入库。",
+          "points": [
+            "四个核心依赖各管什么：Web、MySQL 驱动、Lombok、热部署",
+            "数据源配置：主机 3306、数据库名与 URL，建表时用主键自增",
+            "项目目录分工：static 放前端，application.properties 放配置，java 目录写后端"
+          ],
+          "readMinutes": 1,
+          "chars": 430,
+          "views": 200,
+          "digg": 3,
+          "collect": 5,
+          "url": "https://blog.csdn.net/2601_96565402/article/details/171668496",
+          "seriesId": "spring-boot"
+        }
+      ]
+    },
+    {
+      "id": "network-socket",
+      "name": "Socket 网络编程",
+      "en": "SOCKET & NETWORK",
+      "desc": "从 TCP/IP 分层与「TCP 是字节流」讲起，用 v0 单向发送、v1 双向收发、v2 多人群聊三版代码，把消息边界与并发处理讲透。",
+      "count": 1,
+      "views": 181,
+      "chars": 1477,
+      "minutes": 5,
+      "articles": [
+        {
+          "no": "15",
+          "slug": "tcp-socket-message-boundary",
+          "articleId": 172060386,
+          "title": "从单向到群聊：TCP Socket 消息边界与并发编程",
+          "date": "2026-12-16",
+          "tags": [
+            "网络"
+          ],
+          "cover": "assets/img/covers/csdn-tcp-socket-message-boundary.svg",
+          "coverTitle": "Socket 群聊",
+          "glyph": "聊",
+          "summary": "从计算机网络分层和「TCP 是字节流，不是消息流」讲起，用 v0 单向发送、v1 双向收发、v2 多客户端群聊三版代码迭代，把 Socket 编程里最绕的消息边界、读不满、并发写与断线清理一次讲清。",
+          "points": [
+            "消息边界：约定长度前缀协议——先发长度再发内容，接收端先读长度再读满内容",
+            "读的坑：in.read(msgBytes) 不保证读满，改用 4 字节长度头配合 readInt / readFully",
+            "群聊：服务端维护客户端列表，每来一个连接开一个线程；群发时遍历列表、synchronized 防止并发增删，写失败即移除断线客户端"
+          ],
+          "readMinutes": 5,
+          "chars": 1477,
+          "views": 181,
+          "digg": 2,
+          "collect": 4,
+          "url": "https://blog.csdn.net/2601_96565402/article/details/172060386",
+          "seriesId": "network-socket"
+        }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "no": "01",
+      "slug": "swing-gui-basics",
+      "articleId": 164229887,
+      "title": "Swing GUI入门：UI组成、常用组件、布局与按钮监听",
+      "date": "2026-08-31",
+      "tags": [
+        "java",
+        "开发语言"
+      ],
+      "cover": "assets/img/covers/csdn-swing-gui-basics.svg",
+      "coverTitle": "Swing GUI 入门",
+      "glyph": "窗",
+      "summary": "Swing 桌面开发的起步笔记：先拆清一个界面由「可视化组件、元素规则、内容」三部分组成，再沿着创建窗体、添加组件、注册按钮监听的标准步骤跑通第一个可交互窗口。",
+      "points": [
+        "界面三要素：组件（窗体 / 按钮 / 文本框）、样式规则与内容",
+        "java.awt 与 javax.swing 里常用的包和类各管什么",
+        "七步开发流程，以及图片过大时用 getScaledInstance 缩放"
+      ],
+      "readMinutes": 2,
+      "chars": 559,
+      "views": 360,
+      "digg": 6,
+      "collect": 4,
+      "url": "https://blog.csdn.net/2601_96565402/article/details/164229887",
+      "seriesId": "swing-gobang"
+    },
+    {
+      "no": "02",
+      "slug": "swing-graphics-board",
+      "articleId": 164481603,
+      "title": "Swing绘图：Graphics绘制、paint重绘与五子棋/象棋棋盘",
+      "date": "2026-09-07",
+      "tags": [
+        "java"
+      ],
+      "cover": "assets/img/covers/csdn-swing-graphics-board.svg",
+      "coverTitle": "Graphics 绘图",
+      "glyph": "绘",
+      "summary": "从 Graphics 图形类与继承讲起，动手在窗体上画五子棋棋盘；顺手踩了一个经典坑——为什么拖动窗口图形就消失，以及如何继承 Frame 重写刷新方法把棋盘留住。",
+      "points": [
+        "Graphics 的获取时机：窗体可视化之后才拿得到",
+        "用直线、矩形、圆和背景图画出五子棋 / 象棋棋盘",
+        "拖动窗口图形消失的原因，以及重写 paint 的解决办法"
+      ],
+      "readMinutes": 2,
+      "chars": 499,
+      "views": 166,
+      "digg": 7,
+      "collect": 6,
+      "url": "https://blog.csdn.net/2601_96565402/article/details/164481603",
+      "seriesId": "swing-gobang"
+    },
+    {
+      "no": "03",
+      "slug": "gobang-mouse-place-piece",
+      "articleId": 164810382,
+      "title": "五子棋落子：鼠标监听、坐标矫正、重复判定、重绘与悔棋",
+      "date": "2026-09-10",
+      "tags": [
+        "java"
+      ],
+      "cover": "assets/img/covers/csdn-gobang-mouse-place-piece.svg",
+      "coverTitle": "鼠标落子",
+      "glyph": "落",
+      "summary": "让棋盘真正「能下棋」的一步：用 MouseListener 捕获点击，把像素坐标矫正到最近的交叉点，再加上黑白轮流、越界与重复落子判定，并实现重绘和右键悔棋。",
+      "points": [
+        "坐标矫正：点击位置除以格子长度取整，对齐到交叉点",
+        "用数组保存棋子，重绘时遍历数组保证棋子不消失",
+        "右键悔棋：删掉最后一颗棋子、回退颜色并重新绘制"
+      ],
+      "readMinutes": 1,
+      "chars": 396,
+      "views": 67,
+      "digg": 0,
+      "collect": 4,
+      "url": "https://blog.csdn.net/2601_96565402/article/details/164810382",
+      "seriesId": "swing-gobang"
+    },
+    {
+      "no": "04",
+      "slug": "gobang-controls-win-check",
+      "articleId": 165120507,
+      "title": "五子棋对局优化：按钮控制、对局设置与四方向胜负判断",
+      "date": "2026-09-12",
+      "tags": [
+        "java"
+      ],
+      "cover": "assets/img/covers/csdn-gobang-controls-win-check.svg",
+      "coverTitle": "对局与胜负",
+      "glyph": "局",
+      "summary": "给五子棋补上「对局感」：用按钮控制悔棋与开始新对局、用单选按钮设置执子颜色，并在最后一手落点处沿横、竖、两条斜线双向计数来判断胜负。",
+      "points": [
+        "ActionListener 配合 getSource() 区分按钮，处理悔棋与对局设置",
+        "单选按钮放进 ButtonGroup 实现互斥选择",
+        "从最后一颗棋子落点沿四个方向两端计数，越过棋盘即停止"
+      ],
+      "readMinutes": 1,
+      "chars": 254,
+      "views": 159,
+      "digg": 1,
+      "collect": 3,
+      "url": "https://blog.csdn.net/2601_96565402/article/details/165120507",
+      "seriesId": "swing-gobang"
+    },
+    {
+      "no": "05",
+      "slug": "gobang-ai-scoring",
+      "articleId": 166642510,
+      "title": "五子棋AI：八方向权重计算、HashMap连子评分与空位处理",
+      "date": "2026-09-29",
+      "tags": [
+        "人工智能",
+        "算法"
+      ],
+      "cover": "assets/img/covers/csdn-gobang-ai-scoring.svg",
+      "coverTitle": "AI 连子评分",
+      "glyph": "智",
+      "summary": "给五子棋装上对手：AI 用 HashMap 给空位打分，沿八个方向统计同色连子并按权重挑出最优落点；还专门处理了「中间空一格」的连子，避免把 101110 误判成普通二连。",
+      "points": [
+        "八个方向逻辑相同，提炼出 buildLine 后代码量大幅减少",
+        "连子权重：不同长度与两端封堵情况对应不同分值",
+        "空位两侧连子：先正向再反向拼成整条线，再做评分"
+      ],
+      "readMinutes": 1,
+      "chars": 352,
+      "views": 109,
+      "digg": 1,
+      "collect": 1,
+      "url": "https://blog.csdn.net/2601_96565402/article/details/166642510",
+      "seriesId": "swing-gobang"
+    },
+    {
+      "no": "06",
+      "slug": "gobang-refactor-chess-utils",
+      "articleId": 166844613,
+      "title": "五子棋重构：ChessUtils抽离棋盘逻辑与职责分离",
+      "date": "2026-09-29",
+      "tags": [
+        "重构"
+      ],
+      "cover": "assets/img/covers/csdn-gobang-refactor-chess-utils.svg",
+      "coverTitle": "抽离与重构",
+      "glyph": "构",
+      "summary": "五子棋做完后的第一次「收拾屋子」：把散落在监听器里的棋盘状态、落子、悔棋、胜负判断与 AI 调用抽进 ChessUtils，让监听器只管监听、窗体只管绘制、AI 只管计算。",
+      "points": [
+        "重构前：GoListener 同时管事件、坐标、数据、绘制、胜负与 AI",
+        "重构后：ChessUtils 成为棋盘唯一入口，MyFrame / GoBangUI 都调它",
+        "收益：调用者只关心参数、职责单一，改 bug 时知道去哪找"
+      ],
+      "readMinutes": 1,
+      "chars": 387,
+      "views": 174,
+      "digg": 0,
+      "collect": 5,
+      "url": "https://blog.csdn.net/2601_96565402/article/details/166844613",
+      "seriesId": "swing-gobang"
+    },
+    {
+      "no": "07",
+      "slug": "seq-list-array-list",
+      "articleId": 167032801,
+      "title": "顺序表：数组实现线性表的增删改查、扩容与泛型",
+      "date": "2026-10-04",
+      "tags": [
+        "数据结构"
+      ],
+      "cover": "assets/img/covers/csdn-seq-list-array-list.svg",
+      "coverTitle": "顺序表",
+      "glyph": "表",
+      "summary": "用数组手写一个线性表：定义属性与构造函数，逐个实现增删改查和扩容，并理解 Java 泛型如何让这个「自己写的数组」装得下任意类型的数据。",
+      "points": [
+        "顺序表的三个属性：元素数组、元素个数、数组长度",
+        "插入 / 删除要后移或前移元素，尾部追加前先考虑扩容",
+        "泛型 MyList<E>：创建对象时必须指定具体类型，否则默认 Object"
+      ],
+      "readMinutes": 1,
+      "chars": 403,
+      "views": 211,
+      "digg": 0,
+      "collect": 4,
+      "url": "https://blog.csdn.net/2601_96565402/article/details/167032801",
+      "seriesId": "data-structures"
+    },
+    {
+      "no": "08",
+      "slug": "linked-list-node-ops",
+      "articleId": 167174892,
+      "title": "链表：节点结构、增删插查与头尾指针操作",
+      "date": "2026-10-09",
+      "tags": [
+        "数据结构",
+        "链表"
+      ],
+      "cover": "assets/img/covers/csdn-linked-list-node-ops.svg",
+      "coverTitle": "链表",
+      "glyph": "链",
+      "summary": "换一种存储结构再来一遍线性表：节点由「数据 + 指向下一个节点的指针」组成，依靠指向头尾的指针完成增删插查，也在代码里踩出了头节点、尾节点容易被漏掉的边界问题。",
+      "points": [
+        "节点结构，以及 head / last 指针——它们不是头尾节点本身",
+        "remove 找前驱改 next；insert 必须先遍历到索引位置",
+        "contains 的遍历边界：只判断 temp.next 会漏掉头节点和尾节点"
+      ],
+      "readMinutes": 1,
+      "chars": 357,
+      "views": 154,
+      "digg": 2,
+      "collect": 2,
+      "url": "https://blog.csdn.net/2601_96565402/article/details/167174892",
+      "seriesId": "data-structures"
+    },
+    {
+      "no": "09",
+      "slug": "stack-array-impl",
+      "articleId": 171552709,
+      "title": "栈入门：后进先出、常用方法、数组扩容与括号匹配",
+      "date": "2026-11-28",
+      "tags": [
+        "数据结构",
+        "java"
+      ],
+      "cover": "assets/img/covers/csdn-stack-array-impl.svg",
+      "coverTitle": "栈",
+      "glyph": "栈",
+      "summary": "用数组实现一个后进先出的栈：构造函数与 push、pop、peek、isEmpty 逐个补齐，重点拆解扩容的「新建—复制—替换引用」，最后用括号匹配验证它的实际用途。",
+      "points": [
+        "LIFO：最后压入栈的元素最先被弹出",
+        "扩容三步：新建目标容量的数组、把元素复制过去、替换引用",
+        "括号匹配：越靠后的左括号，越先被之后遇到的右括号消掉"
+      ],
+      "readMinutes": 1,
+      "chars": 209,
+      "views": 159,
+      "digg": 0,
+      "collect": 5,
+      "url": "https://blog.csdn.net/2601_96565402/article/details/171552709",
+      "seriesId": "data-structures"
+    },
+    {
+      "no": "10",
+      "slug": "set-hash-set-impl",
+      "articleId": 171554192,
+      "title": "集合：去重无序、主要方法、HashSet/TreeSet与手写哈希集合实现",
+      "date": "2026-11-28",
+      "tags": [
+        "数据结构"
+      ],
+      "cover": "assets/img/covers/csdn-set-hash-set-impl.svg",
+      "coverTitle": "集合与哈希",
+      "glyph": "集",
+      "summary": "先用一句话记住集合「元素唯一、无序」，再对比 HashSet（哈希表）与 TreeSet（二叉树，可排序、可范围查找），最后动手写一个哈希集合：动态数组加取模定位桶。",
+      "points": [
+        "常用方法：add（重复元素添加失败）、remove、contains、getSize 等",
+        "哈希集合的结构：取模后同余的元素放进同一条动态数组",
+        "常见应用：去重、判存在、求交集并集、查重"
+      ],
+      "readMinutes": 1,
+      "chars": 181,
+      "views": 114,
+      "digg": 1,
+      "collect": 3,
+      "url": "https://blog.csdn.net/2601_96565402/article/details/171554192",
+      "seriesId": "data-structures"
+    },
+    {
+      "no": "11",
+      "slug": "infix-expression-two-stacks",
+      "articleId": 171767995,
+      "title": "【头歌】栈求中缀表达式：双栈算符优先与小数解析（C++实现）",
+      "date": "2026-12-02",
+      "tags": [
+        "数据结构"
+      ],
+      "cover": "assets/img/covers/csdn-infix-expression-two-stacks.svg",
+      "coverTitle": "双栈求表达式",
+      "glyph": "式",
+      "summary": "头歌平台一道 C++ 数据结构题的完整解题记录：不把中缀表达式转成后缀，直接用「操作数栈 + 运算符栈」边扫描边计算，支持 double 小数与运算符优先级比较。",
+      "points": [
+        "扫到数字：一次性读完整个浮点数，压入操作数栈",
+        "扫到运算符：与栈顶比优先级，高的先算、低的入栈，遇右括号弹出到左括号",
+        "表达式以「=」结束，结果统一保留两位小数输出"
+      ],
+      "readMinutes": 1,
+      "chars": 448,
+      "views": 148,
+      "digg": 5,
+      "collect": 4,
+      "url": "https://blog.csdn.net/2601_96565402/article/details/171767995",
+      "seriesId": "data-structures"
+    },
+    {
+      "no": "12",
+      "slug": "java-thread-basics",
+      "articleId": 168644632,
+      "title": "Java多线程基础：Thread/Runnable实现、synchronized线程安全与join等待",
+      "date": "2026-10-21",
+      "tags": [
+        "java",
+        "jvm",
+        "开发语言"
+      ],
+      "cover": "assets/img/covers/csdn-java-thread-basics.svg",
+      "coverTitle": "多线程基础",
+      "glyph": "线",
+      "summary": "多线程第一课：先分清进程与线程，再分别用继承 Thread 和实现 Runnable 两种方式启动线程；随后用「多个线程改同一份数据」引出竞态问题，并用 synchronized 与 join 给出解法。",
+      "points": [
+        "Thread 继承 vs Runnable 实现：后者要包进 Thread 对象再 start",
+        "线程启动后交替执行，run 方法的结束顺序并不可控",
+        "共享数据的「读-改-写」会读到旧值；synchronized 要锁同一个对象，join 用来等待线程结束"
+      ],
+      "readMinutes": 2,
+      "chars": 464,
+      "views": 212,
+      "digg": 0,
+      "collect": 2,
+      "url": "https://blog.csdn.net/2601_96565402/article/details/168644632",
+      "seriesId": "java-concurrency"
+    },
+    {
+      "no": "13",
+      "slug": "java-thread-parallel-coordinate",
+      "articleId": 169561703,
+      "title": "多线程并行与协同：流水线分工、volatile可见性、标志位与join阻塞",
+      "date": "2026-10-30",
+      "tags": [
+        "java",
+        "jvm",
+        "开发语言"
+      ],
+      "cover": "assets/img/covers/csdn-java-thread-parallel-coordinate.svg",
+      "coverTitle": "并行与协同",
+      "glyph": "并",
+      "summary": "把多线程从「会创建」推进到「会调度」：用流水线类比讲并行思想，用 volatile 解决线程间的可见性问题，再聊动态增减线程、数据切片分工，以及标志位、sleep / wait、join 等协同方式。",
+      "points": [
+        "并行拆分：找出可独立并行的工序，比如游戏的输入 / 绘制 / 逻辑三线程",
+        "volatile 保证写操作立即刷回主内存、读操作拿到最新值，避免死等",
+        "分工（动态线程、数据切片）与协同（标志位、阻塞等待）"
+      ],
+      "readMinutes": 2,
+      "chars": 609,
+      "views": 220,
+      "digg": 0,
+      "collect": 4,
+      "url": "https://blog.csdn.net/2601_96565402/article/details/169561703",
+      "seriesId": "java-concurrency"
+    },
+    {
+      "no": "14",
+      "slug": "spring-boot-project-setup",
+      "articleId": 171668496,
+      "title": "Spring Boot项目搭建：依赖选择、MySQL数据源配置与建表注册演示",
+      "date": "2026-11-30",
+      "tags": [
+        "前端",
+        "spring boot",
+        "后端"
+      ],
+      "cover": "assets/img/covers/csdn-spring-boot-project-setup.svg",
+      "coverTitle": "Spring Boot 起步",
+      "glyph": "启",
+      "summary": "一次从零跑通 Spring Boot 的图文记录：在 IDEA 里新建项目，勾选 Spring Web、MySQL Driver、Lombok、DevTools 四个依赖，配好 MySQL 数据源，建一张自增 id 的用户表，最后把前端页面放进 static 演示注册入库。",
+      "points": [
+        "四个核心依赖各管什么：Web、MySQL 驱动、Lombok、热部署",
+        "数据源配置：主机 3306、数据库名与 URL，建表时用主键自增",
+        "项目目录分工：static 放前端，application.properties 放配置，java 目录写后端"
+      ],
+      "readMinutes": 1,
+      "chars": 430,
+      "views": 200,
+      "digg": 3,
+      "collect": 5,
+      "url": "https://blog.csdn.net/2601_96565402/article/details/171668496",
+      "seriesId": "spring-boot"
+    },
+    {
+      "no": "15",
+      "slug": "tcp-socket-message-boundary",
+      "articleId": 172060386,
+      "title": "从单向到群聊：TCP Socket 消息边界与并发编程",
+      "date": "2026-12-16",
+      "tags": [
+        "网络"
+      ],
+      "cover": "assets/img/covers/csdn-tcp-socket-message-boundary.svg",
+      "coverTitle": "Socket 群聊",
+      "glyph": "聊",
+      "summary": "从计算机网络分层和「TCP 是字节流，不是消息流」讲起，用 v0 单向发送、v1 双向收发、v2 多客户端群聊三版代码迭代，把 Socket 编程里最绕的消息边界、读不满、并发写与断线清理一次讲清。",
+      "points": [
+        "消息边界：约定长度前缀协议——先发长度再发内容，接收端先读长度再读满内容",
+        "读的坑：in.read(msgBytes) 不保证读满，改用 4 字节长度头配合 readInt / readFully",
+        "群聊：服务端维护客户端列表，每来一个连接开一个线程；群发时遍历列表、synchronized 防止并发增删，写失败即移除断线客户端"
+      ],
+      "readMinutes": 5,
+      "chars": 1477,
+      "views": 181,
+      "digg": 2,
+      "collect": 4,
+      "url": "https://blog.csdn.net/2601_96565402/article/details/172060386",
+      "seriesId": "network-socket"
+    }
+  ]
+}
