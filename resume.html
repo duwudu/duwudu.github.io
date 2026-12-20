@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>简历 · Ai Hao</title>
+  <meta name="description" content="Ai Hao 的个人简历：个人简介、项目经历、教育背景、专业技能与荣誉奖项。">
+  <meta name="theme-color" content="#f3f0e9">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>(function(){try{var t=localStorage.getItem('ah-theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+</head>
+<body data-page="resume">
+  <header id="siteHeader"></header>
+
+  <main class="page">
+    <div class="container">
+      <div class="page-head">
+        <div>
+          <span class="eyebrow">Resume / Curriculum Vitae</span>
+          <h1>简历 <em>Resume</em></h1>
+          <p id="resumeNote">一份持续更新的在线简历。点击右侧按钮可以直接打印，或导出为 PDF 保存。</p>
+        </div>
+        <div class="page-head-side" style="display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn btn-ink" id="printResume" type="button">打印 / 导出 PDF</button>
+          <a class="btn btn-line" id="resumeMail" href="mailto:dudu@email.cugb.edu.cn">联系我</a>
+        </div>
+      </div>
+
+      <div class="resume-layout">
+        <aside class="resume-aside" id="resumeAside">
+          <div class="resume-card skeleton" style="height:360px"></div>
+          <div class="resume-card skeleton" style="height:240px"></div>
+        </aside>
+        <div class="resume-main" id="resumeMain">
+          <div class="resume-block skeleton" style="height:200px"></div>
+          <div class="resume-block skeleton" style="height:320px"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="siteFooter"></footer>
+
+  <script src="assets/js/markdown.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/pages/resume.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a33"/><stop offset="0.55" stop-color="#ff5a1f"/><stop offset="1" stop-color="#e23f05"/></linearGradient></defs>
+  <rect width="1200" height="750" fill="url(#g1)"/><circle cx="1010" cy="420" r="420" fill="#fff" opacity="0.04"/>
+  
+    <g fill="#16181d" opacity="0.35"><circle cx="860" cy="70" r="3"/><circle cx="860" cy="96" r="3"/><circle cx="860" cy="122" r="3"/><circle cx="860" cy="148" r="3"/><circle cx="886" cy="70" r="3"/><circle cx="886" cy="96" r="3"/><circle cx="886" cy="122" r="3"/><circle cx="886" cy="148" r="3"/><circle cx="912" cy="70" r="3"/><circle cx="912" cy="96" r="3"/><circle cx="912" cy="122" r="3"/><circle cx="912" cy="148" r="3"/><circle cx="938" cy="70" r="3"/><circle cx="938" cy="96" r="3"/><circle cx="938" cy="122" r="3"/><circle cx="938" cy="148" r="3"/><circle cx="964" cy="70" r="3"/><circle cx="964" cy="96" r="3"/><circle cx="964" cy="122" r="3"/><circle cx="964" cy="148" r="3"/><circle cx="990" cy="70" r="3"/><circle cx="990" cy="96" r="3"/><circle cx="990" cy="122" r="3"/><circle cx="990" cy="148" r="3"/><circle cx="1016" cy="70" r="3"/><circle cx="1016" cy="96" r="3"/><circle cx="1016" cy="122" r="3"/><circle cx="1016" cy="148" r="3"/><circle cx="1042" cy="70" r="3"/><circle cx="1042" cy="96" r="3"/><circle cx="1042" cy="122" r="3"/><circle cx="1042" cy="148" r="3"/><circle cx="1068" cy="70" r="3"/><circle cx="1068" cy="96" r="3"/><circle cx="1068" cy="122" r="3"/><circle cx="1068" cy="148" r="3"/></g>
+    <circle cx="1010" cy="420" r="318" fill="#16181d"/>
+    <circle cx="1010" cy="420" r="280" fill="none" stroke="#ff7a45" stroke-width="2" stroke-dasharray="4 12" opacity="0.7"/>
+    <circle cx="1010" cy="420" r="196" fill="none" stroke="#ff7a45" stroke-width="26" opacity="0.95"/>
+    <text x="1010" y="490" text-anchor="middle" font-family="'Inter','PingFang SC','Microsoft YaHei','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="200" font-weight="900" fill="#ffb38a">罐</text>
+    <g font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="21" letter-spacing="5" fill="#16181d">
+      <text x="76" y="98">PROJECT / 01 — WECHAT MINI PROGRAM</text>
+    </g>
+    <rect x="76" y="128" width="44" height="4" fill="#16181d"/>
+    <text x="72" y="420" font-family="'Inter','PingFang SC','Microsoft YaHei','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="142" font-weight="900" letter-spacing="-4" fill="#16181d">解馋罐头</text>
+    <text x="76" y="472" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="25" letter-spacing="6" fill="#16181d" opacity="0.82">TAKEOUT CRAVING BLOCKER</text>
+    <text x="76" y="552" font-family="'Inter','PingFang SC','Microsoft YaHei','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="600" fill="#16181d" opacity="0.86">用沉浸式「假下单」化解点外卖冲动</text>
+    <g font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="22" fill="#16181d">
+      <rect x="76" y="628" width="196" height="54" rx="27" fill="none" stroke="#16181d" stroke-width="2"/>
+      <text x="174" y="663" text-anchor="middle">16 道菜品</text>
+      <rect x="290" y="628" width="196" height="54" rx="27" fill="none" stroke="#16181d" stroke-width="2"/>
+      <text x="388" y="663" text-anchor="middle">12 枚徽章</text>
+      <rect x="504" y="628" width="160" height="54" rx="27" fill="#16181d"/>
+      <text x="584" y="663" text-anchor="middle" fill="#ff9a62">v6 · 6 轮迭代</text>
+    </g>
+  
+</svg>

@@ -1,1 +1,162 @@
-<h1>Ai Hao</h1>
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ai Hao · 个人主页</title>
+  <meta name="description" content="Ai Hao 的个人主页：独立开发者，专注微信小程序与 Web 产品，展示项目案例、技术博客、荣誉里程碑与开源代码仓库。">
+  <meta name="theme-color" content="#f3f0e9">
+  <meta property="og:title" content="Ai Hao · 个人主页">
+  <meta property="og:description" content="把想法，做成能被使用的小产品。项目 · 博客 · 简历 · 开源。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>(function(){try{var t=localStorage.getItem('ah-theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+</head>
+<body data-page="home">
+  <header id="siteHeader"></header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container" aria-label="个人介绍">
+      <div class="hero-grid">
+        <div class="hero-copy" id="heroCopy">
+          <span class="eyebrow hero-eyebrow">Hello, I'm Ai Hao</span>
+          <h1 class="hero-title">
+            <span class="line"><span>把想法，做成</span></span>
+            <span class="line"><span class="hl">能被使用</span></span>
+            <span class="line"><span>的小产品。</span></span>
+          </h1>
+          <p class="hero-lead">我是 <strong>Ai Hao</strong>，一名独立开发者。从产品定义、界面设计、前端开发到自动化测试，一个人把生活里的小麻烦做成顺手的小工具。</p>
+          <div class="hero-actions">
+            <a class="btn btn-ink btn-lg" href="projects.html">看看我的项目</a>
+            <a class="btn btn-line btn-lg" href="blog.html">阅读技术博客</a>
+            <a class="btn btn-ghost" href="resume.html">查看简历 →</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><div class="stat-num"><span>3</span><i>+</i></div><div class="stat-label">开源代码仓库</div></div>
+            <div class="stat"><div class="stat-num"><span>5</span><i></i></div><div class="stat-label">篇技术文章</div></div>
+            <div class="stat"><div class="stat-num"><span>6</span><i></i></div><div class="stat-label">轮产品迭代</div></div>
+          </div>
+        </div>
+        <div class="hero-card" id="heroCard" aria-hidden="true">
+          <div class="hero-deco">✦</div>
+          <div class="hero-portrait">
+            <span class="hero-status"><i class="pulse-dot"></i>开放合作 · Open to work</span>
+            <img src="assets/img/avatar.svg" alt="Ai Hao 的头像">
+          </div>
+          <div class="hero-float">
+            <div class="fi">✦</div>
+            <div><b>解馋罐头 · v6</b><span>最近在打磨的微信小程序</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track" id="marqueeTrack">
+          <span class="marquee-item">微信小程序</span><span class="marquee-item">云开发</span><span class="marquee-item">JavaScript</span><span class="marquee-item">Node.js</span><span class="marquee-item">WXSS 布局</span><span class="marquee-item">自动化测试</span><span class="marquee-item">开源</span><span class="marquee-item">技术写作</span>
+          <span class="marquee-item">微信小程序</span><span class="marquee-item">云开发</span><span class="marquee-item">JavaScript</span><span class="marquee-item">Node.js</span><span class="marquee-item">WXSS 布局</span><span class="marquee-item">自动化测试</span><span class="marquee-item">开源</span><span class="marquee-item">技术写作</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 Selected works -->
+    <section class="sec" id="work">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="sec-label"><span class="idx">01</span>精选项目</div>
+            <h2 class="section-title">把想法落地成 <em>作品</em></h2>
+          </div>
+          <a class="section-more" href="projects.html">全部项目与案例 →</a>
+        </div>
+        <div class="feature-list" id="featuredProjects">
+          <div class="skeleton" style="height:380px"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 About -->
+    <section class="sec" id="about">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="sec-label"><span class="idx">02</span>关于我</div>
+            <h2 class="section-title">写代码，也<em>写产品</em></h2>
+          </div>
+          <a class="section-more" href="resume.html">完整简历 →</a>
+        </div>
+        <div class="about-grid" id="aboutGrid">
+          <div data-reveal>
+            <p class="about-lead">好的产品不必宏大，但一定要<em>解决一个真实的小问题</em>。</p>
+            <p class="about-body">我是 Ai Hao，习惯从真实生活里找题目：从产品定义、交互设计、前端实现，到自动化测试与上线复盘，尽量把每一个环节都做扎实。最近在独立打磨微信小程序「解馋罐头」，也在维护这套可以本地写作、一键发布的个人站点。</p>
+            <div class="about-facts">
+              <div class="fact"><span>所在城市</span><b>北京 · 中国</b></div>
+              <div class="fact"><span>当前专注</span><b>微信小程序 / 云开发</b></div>
+              <div class="fact"><span>开源主页</span><b>github.com/duwudu</b></div>
+              <div class="fact"><span>协作状态</span><b>开放合作与交流</b></div>
+            </div>
+          </div>
+          <div class="skills" id="skillsBox" data-reveal></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Writing -->
+    <section class="sec" id="writing">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="sec-label"><span class="idx">03</span>最新文章</div>
+            <h2 class="section-title">把踩过的坑，写成 <em>笔记</em></h2>
+          </div>
+          <a class="section-more" href="blog.html">全部文章 →</a>
+        </div>
+        <div class="posts-3" id="latestPosts">
+          <div class="skeleton" style="height:360px"></div>
+          <div class="skeleton" style="height:360px"></div>
+          <div class="skeleton" style="height:360px"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 Awards -->
+    <section class="sec" id="honors">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="sec-label"><span class="idx">04</span>荣誉与里程碑</div>
+            <h2 class="section-title">每个阶段，都留个 <em>记号</em></h2>
+          </div>
+          <a class="section-more" href="awards.html">全部荣誉 →</a>
+        </div>
+        <div class="awards-preview" id="awardsPreview"></div>
+      </div>
+    </section>
+
+    <!-- 05 Repos -->
+    <section class="sec" id="repos">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="sec-label"><span class="idx">05</span>开源仓库</div>
+            <h2 class="section-title">代码都在 <em>GitHub</em></h2>
+          </div>
+          <a class="section-more" href="repos.html">查看全部仓库 →</a>
+        </div>
+        <div class="repos-preview" id="reposPreview">
+          <div class="skeleton" style="height:190px"></div>
+          <div class="skeleton" style="height:190px"></div>
+          <div class="skeleton" style="height:190px"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="siteFooter"></footer>
+
+  <script src="assets/js/markdown.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/github.js"></script>
+  <script src="assets/js/pages/home.js"></script>
+</body>
+</html>

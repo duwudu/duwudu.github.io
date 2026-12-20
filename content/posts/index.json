@@ -1,0 +1,81 @@
+[
+  {
+    "slug": "why-jiechan-guantou",
+    "title": "为什么我要做一个「不能下单」的外卖小程序",
+    "date": "2026-12-10",
+    "updated": "2026-12-10",
+    "tags": [
+      "产品思考",
+      "微信小程序"
+    ],
+    "cover": "assets/img/covers/post-why.svg",
+    "excerpt": "深夜想点外卖的时候，真正难的不是省钱，而是熬过那十分钟。解馋罐头不提供真实下单，它用一套沉浸式的「假下单」流程，让冲动在付款之前被消化掉。",
+    "pinned": true,
+    "draft": false,
+    "readingTime": 3
+  },
+  {
+    "slug": "zero-dependency-blog-editor",
+    "title": "零依赖静态博客：我是怎么做本地编辑器与一键发布的",
+    "date": "2026-12-18",
+    "updated": "2026-12-18",
+    "tags": [
+      "Node.js",
+      "开源",
+      "工具"
+    ],
+    "cover": "assets/img/covers/post-editor.svg",
+    "excerpt": "GitHub Pages 只有静态文件，但写作体验不该将就。这个站点用 0 个 npm 依赖：浏览器里编辑 Markdown、拖拽上传图片视频，Node 本地服务负责落盘、重建索引并一键 git push。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 5
+  },
+  {
+    "slug": "v6-iteration-notes",
+    "title": "解馋罐头 v6 复盘：四个细节，把体验拉回正轨",
+    "date": "2026-11-13",
+    "updated": "2026-11-13",
+    "tags": [
+      "产品复盘",
+      "微信小程序",
+      "交互设计"
+    ],
+    "cover": "assets/img/covers/post-v6.svg",
+    "excerpt": "第四轮优化没有再加大功能，而是把四个「用起来别扭」的地方修顺：口味选择与球数联动、成就奖牌弹窗、侧栏定位选餐、半屏滚动修复。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 4
+  },
+  {
+    "slug": "wxss-half-screen-scroll-fix",
+    "title": "半屏弹窗滚不动：一次 WXSS 高度基准的排查笔记",
+    "date": "2026-11-12",
+    "updated": "2026-11-12",
+    "tags": [
+      "微信小程序",
+      "WXSS",
+      "踩坑"
+    ],
+    "cover": "assets/img/covers/post-wxss.svg",
+    "excerpt": "五个半屏面板同时出现「内容被裁掉、手势滚不动」，根因却只有一句话：只写了 max-height，没有给 flex 子项一个确定的高度基准。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 3
+  },
+  {
+    "slug": "138-assertions-smoke-test",
+    "title": "零依赖冒烟测试：用 138 条断言守住一个小程序",
+    "date": "2026-11-08",
+    "updated": "2026-11-12",
+    "tags": [
+      "测试",
+      "工程化",
+      "Node.js"
+    ],
+    "cover": "assets/img/covers/post-138.svg",
+    "excerpt": "没有 Jest，没有构建链，只有 Node 和一个三百多行的脚本——它 mock 了 wx / App / Component，把券、积分、成就、规格联动的核心逻辑全部跑了一遍。",
+    "pinned": false,
+    "draft": false,
+    "readingTime": 3
+  }
+]

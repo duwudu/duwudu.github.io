@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>项目 · Ai Hao</title>
+  <meta name="description" content="Ai Hao 的项目作品集：包含项目使用介绍、技术文档与案例展示。">
+  <meta name="theme-color" content="#f3f0e9">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>(function(){try{var t=localStorage.getItem('ah-theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+</head>
+<body data-page="projects">
+  <header id="siteHeader"></header>
+
+  <main class="page">
+    <div class="container">
+      <div class="page-head">
+        <div>
+          <span class="eyebrow">Projects &amp; Case Studies</span>
+          <h1>做过的 <em>东西</em></h1>
+          <p>每一个项目都按「使用介绍 · 技术文档 · 案例展示」完整记录——既能直接上手用，也能看清背后的实现与取舍。</p>
+        </div>
+        <div class="page-head-side">
+          <span class="chip chip-mono" id="projectCount">— 个项目</span>
+        </div>
+      </div>
+
+      <div class="filter-bar" id="projectFilters" role="tablist" aria-label="按分类筛选项目"></div>
+      <div class="projects-grid" id="projectsGrid">
+        <div class="skeleton" style="height:380px;grid-column:1/-1"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="siteFooter"></footer>
+
+  <script src="assets/js/markdown.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/pages/projects.js"></script>
+</body>
+</html>

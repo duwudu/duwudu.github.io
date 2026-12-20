@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs></defs>
+  <rect width="1200" height="750" fill="#f1ece1"/>
+         <g stroke="#16181d" stroke-width="1" opacity="0.07"><line x1="0" y1="628" x2="1200" y2="628"/></g>
+  
+  <g fill="#16181d" opacity="0.22"><circle cx="880" cy="76" r="2.5"/><circle cx="880" cy="100" r="2.5"/><circle cx="880" cy="124" r="2.5"/><circle cx="904" cy="76" r="2.5"/><circle cx="904" cy="100" r="2.5"/><circle cx="904" cy="124" r="2.5"/><circle cx="928" cy="76" r="2.5"/><circle cx="928" cy="100" r="2.5"/><circle cx="928" cy="124" r="2.5"/><circle cx="952" cy="76" r="2.5"/><circle cx="952" cy="100" r="2.5"/><circle cx="952" cy="124" r="2.5"/><circle cx="976" cy="76" r="2.5"/><circle cx="976" cy="100" r="2.5"/><circle cx="976" cy="124" r="2.5"/><circle cx="1000" cy="76" r="2.5"/><circle cx="1000" cy="100" r="2.5"/><circle cx="1000" cy="124" r="2.5"/><circle cx="1024" cy="76" r="2.5"/><circle cx="1024" cy="100" r="2.5"/><circle cx="1024" cy="124" r="2.5"/><circle cx="1048" cy="76" r="2.5"/><circle cx="1048" cy="100" r="2.5"/><circle cx="1048" cy="124" r="2.5"/><circle cx="1072" cy="76" r="2.5"/><circle cx="1072" cy="100" r="2.5"/><circle cx="1072" cy="124" r="2.5"/><circle cx="1096" cy="76" r="2.5"/><circle cx="1096" cy="100" r="2.5"/><circle cx="1096" cy="124" r="2.5"/><circle cx="1120" cy="76" r="2.5"/><circle cx="1120" cy="100" r="2.5"/><circle cx="1120" cy="124" r="2.5"/></g>
+  <text x="64" y="470" font-family="Georgia,'Times New Roman','Songti SC','SimSun',serif" font-size="360" font-weight="700" fill="#16181d" letter-spacing="-14">138</text>
+  <path d="M78 560 C 260 520, 470 610, 720 548" fill="none" stroke="#ff5a1f" stroke-width="14" stroke-linecap="round"/>
+  <text x="800" y="300" font-family="'Inter','PingFang SC','Microsoft YaHei','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="66" font-weight="900" fill="#16181d">条断言</text>
+  <text x="802" y="356" font-family="'Inter','PingFang SC','Microsoft YaHei','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="600" fill="#4c5260">12 组冒烟测试 · 全部通过</text>
+  <g font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="22" fill="#16181d">
+    <circle cx="818" cy="428" r="17" fill="#0e9f6e"/><path d="m810 428 6 6 10-12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="850" y="436">容量联动 · 44 条</text>
+    <circle cx="818" cy="484" r="17" fill="#0e9f6e"/><path d="m810 484 6 6 10-12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="850" y="492">券与积分 · 32 条</text>
+    <circle cx="818" cy="540" r="17" fill="#0e9f6e"/><path d="m810 540 6 6 10-12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="850" y="548">静态规则 · 20 个 JS 语法</text>
+    <circle cx="818" cy="596" r="17" fill="#ff5a1f"/><path d="m810 596 6 6 10-12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="850" y="604">零依赖 · 一个 node 命令</text>
+  </g>
+  <text x="76" y="96" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="21" letter-spacing="5" fill="#4c5260" opacity="0.78">TESTING — ZERO DEPENDENCY SMOKE TEST</text>
+  <text x="76" y="706" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="22" fill="#4c5260">node tools/smoke-test.js — 138 assertions passed</text>
+
+</svg>

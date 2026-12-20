@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs></defs>
+  <rect width="1200" height="750" fill="#f3efe6"/>
+           <g stroke="#16181d" stroke-width="1" opacity="0.06"><line x1="620" y1="0" x2="620" y2="750"/><line x1="0" y1="640" x2="1200" y2="640"/></g>
+  
+    <g fill="#16181d" opacity="0.25"><circle cx="76" cy="96" r="2.5"/><circle cx="76" cy="120" r="2.5"/><circle cx="100" cy="96" r="2.5"/><circle cx="100" cy="120" r="2.5"/><circle cx="124" cy="96" r="2.5"/><circle cx="124" cy="120" r="2.5"/><circle cx="148" cy="96" r="2.5"/><circle cx="148" cy="120" r="2.5"/><circle cx="172" cy="96" r="2.5"/><circle cx="172" cy="120" r="2.5"/><circle cx="196" cy="96" r="2.5"/><circle cx="196" cy="120" r="2.5"/><circle cx="220" cy="96" r="2.5"/><circle cx="220" cy="120" r="2.5"/><circle cx="244" cy="96" r="2.5"/><circle cx="244" cy="120" r="2.5"/><circle cx="268" cy="96" r="2.5"/><circle cx="268" cy="120" r="2.5"/><circle cx="292" cy="96" r="2.5"/><circle cx="292" cy="120" r="2.5"/><circle cx="316" cy="96" r="2.5"/><circle cx="316" cy="120" r="2.5"/><circle cx="340" cy="96" r="2.5"/><circle cx="340" cy="120" r="2.5"/><circle cx="364" cy="96" r="2.5"/><circle cx="364" cy="120" r="2.5"/><circle cx="388" cy="96" r="2.5"/><circle cx="388" cy="120" r="2.5"/></g>
+    <rect x="742" y="150" width="180" height="130" rx="22" fill="#16181d" stroke="#16181d" stroke-width="0"/><rect x="946" y="150" width="190" height="130" rx="22" fill="#ff5a1f" stroke="#16181d" stroke-width="0"/><rect x="742" y="304" width="394" height="96" rx="22" fill="#1f4fff" stroke="#16181d" stroke-width="0"/><text x="764" y="376" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="21" font-weight="700" fill="#fff">精选项目 · 01</text><rect x="742" y="424" width="188" height="186" rx="22" fill="#16181d" stroke="#16181d" stroke-width="0"/><text x="764" y="586" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="46" font-weight="700" fill="#ffb38a">v6</text><rect x="954" y="424" width="182" height="186" rx="22" fill="#e8e2d4" stroke="#16181d" stroke-width="2"/><text x="976" y="586" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="21" font-weight="700" fill="#16181d">CASE</text>
+    <circle cx="1010" cy="588" r="58" fill="#ff5a1f"/>
+    <path d="M988 588h44m-16-16 16 16-16 16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="76" y="170" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="21" letter-spacing="5" fill="#16181d" opacity="0.7">PROJECT / 03 — PERSONAL SITE</text>
+    <text x="72" y="330" font-family="'Inter','PingFang SC','Microsoft YaHei','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="118" font-weight="900" letter-spacing="-5" fill="#16181d">duwudu</text>
+    <text x="76" y="404" font-family="Georgia,'Times New Roman','Songti SC','SimSun',serif" font-style="italic" font-size="64" fill="#ff5a1f">.github.io</text>
+    <text x="76" y="500" font-family="'Inter','PingFang SC','Microsoft YaHei','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="36" font-weight="700" fill="#16181d">个人主页 · 博客 · 项目展示</text>
+    <text x="76" y="552" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="22" fill="#16181d" opacity="0.65">STATIC SITE + LOCAL EDITOR + ONE-CLICK PUBLISH</text>
+    <rect x="76" y="624" width="220" height="54" rx="27" fill="#16181d"/>
+    <text x="186" y="659" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="21" fill="#f3efe6">原生三件套</text>
+    <rect x="312" y="624" width="180" height="54" rx="27" fill="none" stroke="#16181d" stroke-width="2"/>
+    <text x="402" y="659" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="21" fill="#16181d">零依赖</text>
+  
+</svg>

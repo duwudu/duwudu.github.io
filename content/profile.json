@@ -1,0 +1,132 @@
+{
+  "name": "Ai Hao",
+  "handle": "duwudu",
+  "role": "独立开发者 · 微信小程序 / Web",
+  "status": "开放合作 · Open to work",
+  "location": "北京 · 中国",
+  "email": "dudu@email.cugb.edu.cn",
+  "github": "https://github.com/duwudu",
+  "avatar": "assets/img/avatar.svg",
+  "heroLines": [
+    "把想法，做成",
+    "能被使用",
+    "的小产品。"
+  ],
+  "heroLead": "我是 <strong>Ai Hao</strong>，一名独立开发者。从产品定义、界面设计、前端开发到自动化测试，一个人把生活里的小麻烦做成顺手的小工具。",
+  "workingOn": {
+    "title": "解馋罐头 · v6",
+    "note": "最近在打磨的微信小程序"
+  },
+  "marquee": [
+    "微信小程序",
+    "云开发",
+    "JavaScript",
+    "Node.js",
+    "WXSS 布局",
+    "自动化测试",
+    "开源",
+    "技术写作"
+  ],
+  "stats": [
+    {
+      "num": "3",
+      "suffix": "+",
+      "label": "开源代码仓库"
+    },
+    {
+      "num": "5",
+      "suffix": "",
+      "label": "篇技术文章"
+    },
+    {
+      "num": "6",
+      "suffix": "",
+      "label": "轮产品迭代"
+    }
+  ],
+  "aboutLead": "好的产品不必宏大，但一定要<em>解决一个真实的小问题</em>。",
+  "aboutBody": [
+    "我是 Ai Hao，习惯从真实生活里找题目：从产品定义、交互设计、前端实现，到自动化测试与上线复盘，尽量把每一个环节都做扎实。",
+    "最近在独立打磨微信小程序「解馋罐头」——它不提供真实下单，而是用沉浸式的「假下单」流程，帮想减肥又馋外卖的人把冲动消化掉；同时也在维护这套可以本地写作、一键发布的个人站点。"
+  ],
+  "facts": [
+    {
+      "label": "所在城市",
+      "value": "北京 · 中国"
+    },
+    {
+      "label": "当前专注",
+      "value": "微信小程序 / 云开发"
+    },
+    {
+      "label": "开源主页",
+      "value": "github.com/duwudu"
+    },
+    {
+      "label": "协作状态",
+      "value": "开放合作与交流"
+    }
+  ],
+  "introShort": "把想法做成能被使用的小产品。这里是我在 GitHub 上的公开仓库，持续更新中。",
+  "skills": [
+    {
+      "group": "前端 & 小程序",
+      "items": [
+        {
+          "name": "微信小程序原生开发",
+          "level": 92
+        },
+        {
+          "name": "WXSS / 响应式布局",
+          "level": 88
+        },
+        {
+          "name": "JavaScript (ES6+)",
+          "level": 86
+        },
+        {
+          "name": "HTML / CSS 视觉还原",
+          "level": 88
+        }
+      ]
+    },
+    {
+      "group": "后端 & 工程化",
+      "items": [
+        {
+          "name": "Node.js 零依赖服务",
+          "level": 82
+        },
+        {
+          "name": "微信云开发 / 云函数",
+          "level": 78
+        },
+        {
+          "name": "Git / GitHub Pages",
+          "level": 86
+        },
+        {
+          "name": "自动化测试脚本",
+          "level": 84
+        }
+      ]
+    },
+    {
+      "group": "产品 & 表达",
+      "items": [
+        {
+          "name": "产品定义与体验设计",
+          "level": 86
+        },
+        {
+          "name": "交互原型与视觉设计",
+          "level": 80
+        },
+        {
+          "name": "技术写作与文档",
+          "level": 84
+        }
+      ]
+    }
+  ]
+}

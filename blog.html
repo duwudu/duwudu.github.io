@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>博客 · Ai Hao</title>
+  <meta name="description" content="Ai Hao 的技术博客：小程序开发、前端工程化、产品复盘与独立开发笔记。">
+  <meta name="theme-color" content="#f3f0e9">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>(function(){try{var t=localStorage.getItem('ah-theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+</head>
+<body data-page="blog">
+  <header id="siteHeader"></header>
+
+  <main class="page">
+    <div class="container">
+      <div class="page-head">
+        <div>
+          <span class="eyebrow">Blog &amp; Notes</span>
+          <h1>写下来的 <em>思考</em></h1>
+          <p>关于小程序、前端工程化与产品复盘的真实记录。文章中的图片、演示视频都可以直接在页面里查看与播放。</p>
+        </div>
+        <div class="page-head-side">
+          <span class="chip chip-mono" id="postCount">— 篇文章</span>
+        </div>
+      </div>
+
+      <div class="blog-toolbar">
+        <div class="filter-bar" id="blogFilters" role="tablist" aria-label="按标签筛选文章"></div>
+        <label class="search-box" aria-label="搜索文章">
+          <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.6 4.6"/></svg>
+          <input type="search" id="blogSearch" placeholder="搜索标题、摘要或标签…" autocomplete="off">
+        </label>
+      </div>
+
+      <div id="blogContent">
+        <div class="skeleton" style="height:340px;margin-bottom:26px"></div>
+        <div class="blog-grid">
+          <div class="skeleton" style="height:360px"></div>
+          <div class="skeleton" style="height:360px"></div>
+          <div class="skeleton" style="height:360px"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="siteFooter"></footer>
+
+  <script src="assets/js/markdown.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/pages/blog.js"></script>
+</body>
+</html>

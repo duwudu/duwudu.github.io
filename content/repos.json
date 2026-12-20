@@ -1,0 +1,47 @@
+[
+  {
+    "name": "takeout-craving-blocker",
+    "full_name": "duwudu/takeout-craving-blocker",
+    "description": "解馋罐头 · 用沉浸式「假下单」化解点外卖冲动的微信小程序（v6）",
+    "html_url": "https://github.com/duwudu/takeout-craving-blocker",
+    "homepage": "",
+    "language": "JavaScript",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "topics": ["wechat-miniprogram", "cloud-development", "vanilla-js"],
+    "pushed_at": "2026-11-14T01:03:00Z",
+    "updated_at": "2026-11-14T01:03:00Z",
+    "size": 32971,
+    "default_branch": "main"
+  },
+  {
+    "name": "duwudu.github.io",
+    "full_name": "duwudu/duwudu.github.io",
+    "description": "个人主页 · 博客 · 项目展示 · 本地写作编辑器（原生三件套，零依赖）",
+    "html_url": "https://github.com/duwudu/duwudu.github.io",
+    "homepage": "https://duwudu.github.io",
+    "language": "HTML",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "topics": ["github-pages", "personal-website", "static-site", "markdown-editor"],
+    "pushed_at": "2026-12-18T09:22:40Z",
+    "updated_at": "2026-12-18T09:22:40Z",
+    "size": 1024,
+    "default_branch": "main"
+  },
+  {
+    "name": "MyRepo",
+    "full_name": "duwudu/MyRepo",
+    "description": "个人练习与实验用仓库",
+    "html_url": "https://github.com/duwudu/MyRepo",
+    "homepage": "",
+    "language": "",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "topics": [],
+    "pushed_at": "2026-11-14T00:51:35Z",
+    "updated_at": "2026-11-14T00:51:35Z",
+    "size": 1,
+    "default_branch": "main"
+  }
+]

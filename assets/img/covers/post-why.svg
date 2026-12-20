@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs><linearGradient id="bgp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1f29"/><stop offset="1" stop-color="#0e1015"/></linearGradient></defs>
+  <rect width="1200" height="750" fill="url(#bgp)"/>
+  
+  <circle cx="1006" cy="470" r="268" fill="#ff5a1f"/>
+  <circle cx="1006" cy="470" r="268" fill="none" stroke="#fff" stroke-width="2" opacity="0.18"/>
+  <circle cx="1006" cy="470" r="206" fill="none" stroke="#16181d" stroke-width="2" stroke-dasharray="3 12" stroke-linecap="round"/>
+  <text x="1006" y="540" text-anchor="middle" font-family="'Inter','PingFang SC','Microsoft YaHei','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="170" font-weight="900" fill="#16181d">忍住</text>
+  <g fill="#ffffff" opacity="0.28"><circle cx="76" cy="150" r="2.5"/><circle cx="76" cy="174" r="2.5"/><circle cx="76" cy="198" r="2.5"/><circle cx="100" cy="150" r="2.5"/><circle cx="100" cy="174" r="2.5"/><circle cx="100" cy="198" r="2.5"/><circle cx="124" cy="150" r="2.5"/><circle cx="124" cy="174" r="2.5"/><circle cx="124" cy="198" r="2.5"/><circle cx="148" cy="150" r="2.5"/><circle cx="148" cy="174" r="2.5"/><circle cx="148" cy="198" r="2.5"/><circle cx="172" cy="150" r="2.5"/><circle cx="172" cy="174" r="2.5"/><circle cx="172" cy="198" r="2.5"/><circle cx="196" cy="150" r="2.5"/><circle cx="196" cy="174" r="2.5"/><circle cx="196" cy="198" r="2.5"/><circle cx="220" cy="150" r="2.5"/><circle cx="220" cy="174" r="2.5"/><circle cx="220" cy="198" r="2.5"/><circle cx="244" cy="150" r="2.5"/><circle cx="244" cy="174" r="2.5"/><circle cx="244" cy="198" r="2.5"/><circle cx="268" cy="150" r="2.5"/><circle cx="268" cy="174" r="2.5"/><circle cx="268" cy="198" r="2.5"/><circle cx="292" cy="150" r="2.5"/><circle cx="292" cy="174" r="2.5"/><circle cx="292" cy="198" r="2.5"/></g>
+  <text x="76" y="96" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="21" letter-spacing="5" fill="#ffb999" opacity="0.78">PRODUCT THINKING — 2026</text>
+  <text x="72" y="300" font-family="'Inter','PingFang SC','Microsoft YaHei','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="78" font-weight="800" fill="#f3efe6">为什么我要做一个</text>
+  <text x="72" y="420" font-family="'Inter','PingFang SC','Microsoft YaHei','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="104" font-weight="900" letter-spacing="-3" fill="#ffb38a">「不能下单」的</text>
+  <text x="72" y="534" font-family="'Inter','PingFang SC','Microsoft YaHei','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="104" font-weight="900" letter-spacing="-3" fill="#f3efe6">外卖小程序</text>
+  <text x="76" y="668" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="24" fill="#8f96a8">零真实支付 · 零真实下单 · 只化解冲动</text>
+
+</svg>

@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="解馋罐头界面示意：选餐首页与忍住凭证">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f0e7"/><stop offset="1" stop-color="#e9e3d5"/></linearGradient>
+    <linearGradient id="c1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd2b0"/><stop offset="1" stop-color="#ffb886"/></linearGradient>
+    <linearGradient id="c2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe7a8"/><stop offset="1" stop-color="#ffd66e"/></linearGradient>
+    <linearGradient id="c3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc4b0"/><stop offset="1" stop-color="#ff9f84"/></linearGradient>
+    <linearGradient id="c4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe0ff"/><stop offset="1" stop-color="#a9c4ff"/></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#16181d" flood-opacity="0.22"/></filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <circle cx="1470" cy="120" r="260" fill="#ff5a1f" opacity="0.12"/>
+  <circle cx="90" cy="930" r="220" fill="#1f4fff" opacity="0.08"/>
+  <g font-family="'JetBrains Mono',Consolas,monospace" font-size="22" letter-spacing="4" fill="#4c5260">
+    <text x="70" y="82">TAKEOUT CRAVING BLOCKER · UI 示意</text>
+  </g>
+  <text x="70" y="150" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="54" font-weight="900" fill="#16181d" letter-spacing="-2">界面示意：选餐首页 &amp; 忍住凭证</text>
+  <text x="70" y="196" font-family="'JetBrains Mono',Consolas,monospace" font-size="21" fill="#6b7280">基于 v6 实际交互、文案与规格重绘 · 非真机截图</text>
+
+  <!-- ============ Phone 1: 首页 ============ -->
+  <g filter="url(#sh)" transform="translate(150 250)">
+    <rect x="0" y="0" width="440" height="690" rx="54" fill="#0c0e13"/>
+    <rect x="14" y="14" width="412" height="662" rx="42" fill="#f5f2ea"/>
+    <!-- header -->
+    <text x="42" y="62" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="26" font-weight="900" fill="#16181d">解馋罐头</text>
+    <text x="398" y="60" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#7a8190">朝阳门店</text>
+    <!-- sidebar -->
+    <rect x="14" y="86" width="104" height="590" fill="#eae5d8"/>
+    <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#8a8f9c" text-anchor="middle">
+      <text x="66" y="136">招牌</text>
+      <text x="66" y="196" fill="#ff5a1f" font-weight="800">粉面</text>
+      <text x="66" y="256">汉堡</text>
+      <text x="66" y="316">炸鸡</text>
+      <text x="66" y="376">甜品</text>
+      <text x="66" y="436">饮品</text>
+      <text x="66" y="496">轻食</text>
+    </g>
+    <rect x="24" y="168" width="84" height="42" rx="12" fill="#ffffff"/>
+    <rect x="24" y="182" width="5" height="16" rx="2.5" fill="#ff5a1f"/>
+    <!-- cards -->
+    <g>
+      <rect x="132" y="104" width="134" height="168" rx="18" fill="#fff"/>
+      <rect x="140" y="112" width="118" height="88" rx="12" fill="url(#c1)"/>
+      <text x="199" y="164" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="900" fill="#16181d" opacity="0.28">粉</text>
+      <text x="148" y="222" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="800" fill="#16181d">螺蛳粉</text>
+      <text x="148" y="252" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="800" fill="#ff5a1f">¥16 起</text>
+      <circle cx="240" cy="242" r="14" fill="#ff5a1f"/><path d="M240 235v14M233 242h14" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <g>
+      <rect x="280" y="104" width="134" height="168" rx="18" fill="#fff"/>
+      <rect x="288" y="112" width="118" height="88" rx="12" fill="url(#c2)"/>
+      <text x="347" y="164" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="900" fill="#16181d" opacity="0.28">面</text>
+      <text x="296" y="222" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="800" fill="#16181d">火鸡面</text>
+      <text x="296" y="252" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="800" fill="#ff5a1f">¥13 起</text>
+      <circle cx="388" cy="242" r="14" fill="#ff5a1f"/><path d="M388 235v14M381 242h14" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <g>
+      <rect x="132" y="286" width="134" height="168" rx="18" fill="#fff"/>
+      <rect x="140" y="294" width="118" height="88" rx="12" fill="url(#c3)"/>
+      <text x="199" y="346" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="900" fill="#16181d" opacity="0.28">粉</text>
+      <text x="148" y="404" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="800" fill="#16181d">酸辣粉</text>
+      <text x="148" y="434" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="800" fill="#ff5a1f">¥14 起</text>
+      <circle cx="240" cy="424" r="14" fill="#ff5a1f"/><path d="M240 417v14M233 424h14" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <g>
+      <rect x="280" y="286" width="134" height="168" rx="18" fill="#fff"/>
+      <rect x="288" y="294" width="118" height="88" rx="12" fill="url(#c4)"/>
+      <text x="347" y="346" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="900" fill="#16181d" opacity="0.28">线</text>
+      <text x="296" y="404" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="800" fill="#16181d">肥汁米线</text>
+      <text x="296" y="434" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="800" fill="#ff5a1f">¥18 起</text>
+      <circle cx="388" cy="424" r="14" fill="#ff5a1f"/><path d="M388 417v14M381 424h14" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <!-- grouped section hint -->
+    <rect x="132" y="478" width="282" height="96" rx="18" fill="#fff" opacity="0.65" stroke="#e4decf" stroke-dasharray="6 8"/>
+    <text x="152" y="516" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="700" fill="#8a8f9c">下一组 · 汉堡 / 炸鸡</text>
+    <text x="152" y="546" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#a3a8b3">向下滚动，左侧分类自动高亮联动</text>
+    <!-- bottom bar -->
+    <rect x="14" y="598" width="412" height="78" fill="#ffffff"/>
+    <line x1="14" y1="598" x2="426" y2="598" stroke="#e7e2d6"/>
+    <circle cx="58" cy="636" r="21" fill="#16181d"/>
+    <text x="58" y="643" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="800" fill="#f5f2ea">2</text>
+    <text x="92" y="632" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="800" fill="#16181d">想吃清单 ¥25</text>
+    <text x="92" y="656" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#8a8f9c">还没有真正下单</text>
+    <rect x="296" y="612" width="126" height="48" rx="24" fill="#ff5a1f"/>
+    <text x="359" y="643" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="800" fill="#fff">去结算 →</text>
+  </g>
+
+  <!-- ============ Phone 2: 我的 / 小票 ============ -->
+  <g filter="url(#sh)" transform="translate(1010 250)">
+    <rect x="0" y="0" width="440" height="690" rx="54" fill="#0c0e13"/>
+    <rect x="14" y="14" width="412" height="662" rx="42" fill="#f5f2ea"/>
+    <text x="42" y="62" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="26" font-weight="900" fill="#16181d">我的</text>
+    <text x="398" y="60" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#7a8190">成就 · 图鉴 · 小票</text>
+    <!-- medals row -->
+    <g>
+      <circle cx="78" cy="132" r="34" fill="#fff1e8"/><text x="78" y="142" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="900" fill="#ff5a1f">一</text>
+      <circle cx="170" cy="132" r="34" fill="#fff7df"/><text x="170" y="142" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="900" fill="#e39a00">三</text>
+      <circle cx="262" cy="132" r="34" fill="#eaf7f1"/><text x="262" y="142" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="900" fill="#0e9f6e">周</text>
+      <circle cx="354" cy="132" r="34" fill="#eef1ff"/><text x="354" y="142" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="900" fill="#1f4fff">省</text>
+      <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#7a8190" text-anchor="middle">
+        <text x="78" y="186">第一步</text><text x="170" y="186">三日不断</text><text x="262" y="186">一周自律</text><text x="354" y="186">省下第一笔</text>
+      </g>
+    </g>
+    <!-- receipt card -->
+    <g>
+      <rect x="42" y="216" width="336" height="432" rx="14" fill="#fffdf7" stroke="#e9e2d3"/>
+      <text x="210" y="258" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="26" font-weight="900" fill="#16181d" letter-spacing="4">忍 住 凭 证</text>
+      <text x="210" y="286" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8a8f9c">NO. 20261112-0086 · 朝阳门店</text>
+      <line x1="62" y1="304" x2="358" y2="304" stroke="#16181d" stroke-opacity="0.22" stroke-dasharray="5 5"/>
+      <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#16181d">
+        <text x="62" y="334">螺蛳粉（原味·中份）</text><text x="358" y="334" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace">¥16</text>
+        <text x="62" y="366">冰激凌（双球）</text><text x="358" y="366" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace">¥9</text>
+        <text x="62" y="398">炸鸡桶（6块）</text><text x="358" y="398" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace">¥39</text>
+        <text x="62" y="430" fill="#ff5a1f">新人解馋券（满20减7）</text><text x="358" y="430" text-anchor="end" fill="#ff5a1f" font-family="'JetBrains Mono',Consolas,monospace">-¥7</text>
+        <text x="62" y="462">包装费 / 配送费</text><text x="358" y="462" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace">¥2 / ¥0</text>
+      </g>
+      <line x1="62" y1="480" x2="358" y2="480" stroke="#16181d" stroke-opacity="0.22" stroke-dasharray="5 5"/>
+      <text x="62" y="514" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="800" fill="#16181d">应付</text>
+      <text x="358" y="518" text-anchor="end" font-family="'Georgia',serif" font-size="34" font-weight="700" fill="#16181d">¥59</text>
+      <text x="62" y="546" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#7a8190">本单实付</text>
+      <text x="358" y="546" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="16" font-weight="700" fill="#0e9f6e">¥0.00</text>
+      <text x="62" y="580" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#7a8190">本次省下</text>
+      <text x="358" y="580" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="17" font-weight="700" fill="#ff5a1f">¥59</text>
+      <text x="62" y="606" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#8a8f9c">总热量 1340 kcal · 获得积分 +10</text>
+      <line x1="62" y1="618" x2="358" y2="618" stroke="#16181d" stroke-opacity="0.18" stroke-dasharray="5 5"/>
+      <text x="210" y="636" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#8a8f9c">※ 本单未真实下单，未产生任何扣款</text>
+    </g>
+    <!-- stamp -->
+    <g transform="rotate(-12 366 232)">
+      <circle cx="366" cy="232" r="36" fill="none" stroke="#ff5a1f" stroke-width="3" opacity="0.9"/>
+      <circle cx="366" cy="232" r="28" fill="none" stroke="#ff5a1f" stroke-width="1.5" opacity="0.6"/>
+      <text x="366" y="228" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="900" fill="#ff5a1f">已</text>
+      <text x="366" y="248" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="900" fill="#ff5a1f">忍住</text>
+    </g>
+  </g>
+
+  <!-- captions -->
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" fill="#4c5260">
+    <text x="370" y="974" text-anchor="middle"><tspan font-weight="800" fill="#16181d">首页 · 侧栏定位选餐</tspan>　左侧分类定位 + 右侧分组菜品流</text>
+    <text x="1230" y="974" text-anchor="middle"><tspan font-weight="800" fill="#16181d">我的 · 成就与小票</tspan>　热敏纸样式「忍住凭证」</text>
+  </g>
+</svg>

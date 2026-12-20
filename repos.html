@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>代码仓库 · Ai Hao</title>
+  <meta name="description" content="Ai Hao 的 GitHub 开源代码仓库：实时同步 GitHub 数据，离线时自动回退到本地快照。">
+  <meta name="theme-color" content="#f3f0e9">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>(function(){try{var t=localStorage.getItem('ah-theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+</head>
+<body data-page="repos">
+  <header id="siteHeader"></header>
+
+  <main class="page">
+    <div class="container">
+      <div class="page-head">
+        <div>
+          <span class="eyebrow">Open Source · GitHub</span>
+          <h1>开源 <em>代码仓库</em></h1>
+          <p>页面会实时读取 GitHub 上的公开仓库信息；如果接口限流或断网，会自动回退到本地快照，保证内容始终可读。</p>
+        </div>
+      </div>
+
+      <div class="repo-hero">
+        <div class="repo-profile" id="repoProfile">
+          <div class="skeleton" style="width:92px;height:92px;border-radius:24px"></div>
+          <div style="flex:1">
+            <div class="skeleton" style="height:26px;width:50%"></div>
+            <div class="skeleton" style="height:16px;margin-top:12px;width:80%"></div>
+          </div>
+        </div>
+        <div class="repo-stat-card" id="repoStats">
+          <div><b>—</b><span>公开仓库</span></div>
+          <div><b>—</b><span>累计 Star</span></div>
+          <div><b>—</b><span>主要语言</span></div>
+          <div><b>—</b><span>最近更新</span></div>
+        </div>
+      </div>
+
+      <div class="repo-toolbar">
+        <div class="filter-bar" id="repoFilters" style="margin-bottom:0"></div>
+        <span class="src-note" id="repoSource"></span>
+      </div>
+
+      <div class="repo-grid" id="repoGrid">
+        <div class="skeleton" style="height:230px"></div>
+        <div class="skeleton" style="height:230px"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="siteFooter"></footer>
+
+  <script src="assets/js/markdown.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/github.js"></script>
+  <script src="assets/js/pages/repos.js"></script>
+</body>
+</html>

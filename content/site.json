@@ -1,0 +1,16 @@
+{
+  "title": "Ai Hao · 个人主页",
+  "name": "Ai Hao",
+  "logoText": "AH",
+  "slogan": "把想法，做成能被使用的小产品。项目 · 博客 · 简历 · 开源，都在这里。",
+  "description": "Ai Hao 的个人主页：独立开发者，专注微信小程序与 Web 产品。",
+  "githubUser": "duwudu",
+  "location": "北京 · 中国",
+  "email": "dudu@email.cugb.edu.cn",
+  "footerNote": "用原生 HTML / CSS / JS 手工搭建 · 开源可复用",
+  "repoOrder": [
+    "takeout-craving-blocker",
+    "duwudu.github.io",
+    "MyRepo"
+  ]
+}

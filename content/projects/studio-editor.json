@@ -1,0 +1,79 @@
+{
+  "slug": "studio-editor",
+  "title": "Studio · 本地写作与发布工具",
+  "subtitle": "零依赖的浏览器编辑器：写 Markdown、管项目、传图片视频，一键提交并推送到 GitHub Pages。",
+  "category": "开源工具",
+  "year": "2026",
+  "period": "2026.12",
+  "role": "独立开发 · 工具设计 / Node.js / 前端",
+  "status": "已上线 · 随站点开源",
+  "featured": true,
+  "order": 2,
+  "cover": "assets/img/covers/studio.svg",
+  "tags": [
+    "Node.js",
+    "Markdown",
+    "开源",
+    "效率工具"
+  ],
+  "stack": [
+    "原生 JavaScript",
+    "Node.js 内置模块",
+    "Git / GitHub Pages",
+    "自研 Markdown 渲染器"
+  ],
+  "metrics": [
+    {
+      "value": "0",
+      "label": "个 npm 依赖"
+    },
+    {
+      "value": "9",
+      "label": "类管理面板"
+    },
+    {
+      "value": "1",
+      "label": "键提交并推送"
+    },
+    {
+      "value": "12",
+      "label": "个本地 API"
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub 仓库",
+      "url": "https://github.com/duwudu/duwudu.github.io"
+    },
+    {
+      "label": "阅读：实现思路",
+      "url": "post.html?slug=zero-dependency-blog-editor"
+    }
+  ],
+  "overviewDesc": "为什么在 GitHub Pages 上还要一个本地编辑器，以及它凭什么零依赖。",
+  "overview": "GitHub Pages 只能托管静态文件，没有后台。**Studio** 是随这个站点一起开源的一体化写作工具：一个本地 Node 服务 + 一个浏览器编辑器页面，让你像用 CMS 一样管理纯静态博客。\n\n## 它解决什么\n\n- **不想每次改文章都开 IDE**：标题、日期、标签、封面、摘要用表单填，正文 Markdown 左右分栏实时预览；\n- **图片和视频粘贴即用**：拖拽或粘贴上传到 `assets/media/YYYY/`，自动插入 Markdown 片段，文章与项目页直接可播放；\n- **项目展示结构化**：一个项目包含概览、使用介绍、技术文档、案例展示四个模块，案例可混合多张图与视频；\n- **发布要安全**：保存只是写文件，「提交并推送」才执行 Git 操作，推送日志实时可见。\n\n## 设计原则\n\n1. **零依赖**：只用 Node 内置模块（`http` / `fs` / `path` / `child_process`），不需要 `npm install`；\n2. **文件即数据库**：内容全是仓库里的 Markdown 与 JSON，可以用 Git 管理，也可以随时用别的编辑器改；\n3. **同一套渲染**：编辑器预览与线上页面共用同一个 `markdown.js`，所见即所得；\n4. **只监听本机**：服务绑定 `127.0.0.1`，不对公网开放；推到 GitHub Pages 的只有静态资源，不含任何后端接口。\n\n## 能力清单\n\n| 面板 | 能做什么 |\n| --- | --- |\n| 总览 | 统计文章 / 项目 / 媒体数量，展示未提交改动与最近提交 |\n| 文章 | 新建、编辑、删除、置顶、草稿；Markdown 工具栏；实时预览；媒体库选取 |\n| 项目 | 编辑元信息、指标、链接、技术栈；概览 / 使用介绍 / 技术文档三段 Markdown；案例与媒体排序 |\n| 资料与简历 | Hero 文案、关于我、技能、经历、教育、语言，全部表单化 |\n| 荣誉 | 添加 / 编辑奖项与里程碑，支持上传证书图片 |\n| 站点设置 | 站点名、标语、GitHub 用户名、仓库排序、页脚说明 |\n| 媒体库 | 上传图片 / 视频 / 音频，复制 Markdown 引用，删除文件 |\n| 发布 | 查看改动文件、填写提交信息、提交并推送、查看实时 Git 日志 |",
+  "usageDesc": "三步开始写作：启动服务、打开编辑器、提交并推送。",
+  "usage": "## 环境要求\n\n- Node.js 18 及以上（不需要安装任何依赖）\n- Git（已配置好可以推送本仓库的凭据）\n\n## 启动\n\n在仓库根目录执行：\n\n```bash\nnode server.mjs\n# 或者\nnpm start\n```\n\n终端会打印：\n\n```text\n  Site    http://127.0.0.1:4173/\n  Studio  http://127.0.0.1:4173/editor\n```\n\n浏览器打开 **http://127.0.0.1:4173/editor** 即进入编辑器；站点首页仍可在 `/` 实时预览改动。\n\n## 写一篇文章\n\n1. 左侧进入「文章」→ 点击「新建文章」；\n2. 填写标题、日期、标签、摘要，选择封面（可用 `assets/img/covers/` 里已有的，也可以上传）；\n3. 在正文区写作，工具栏支持标题、粗体、引用、代码块、表格、图片、视频；\n4. 把图片或视频拖进编辑区，会自动上传并插入一段 Markdown：\n   - 图片：`![说明](assets/media/2026-12/xxx.png)`\n   - 视频：`![说明](assets/media/2026-12/demo.mp4 \"封面图地址\")`（第三个参数是视频封面，可省略）\n5. 右侧实时预览确认效果，点击「保存文章」——此时只是写入磁盘并重建索引；\n6. 进入「发布」→ 填写提交信息 → 点击「提交并推送」。\n\n## 上传媒体\n\n- 支持格式：图片 `png / jpg / jpeg / webp / gif / svg`，视频 `mp4 / webm / mov / m4v`，音频 `mp3 / wav / ogg / m4a`；\n- 单个文件大小上限默认 200 MB（可在 `server.mjs` 的 `MAX_UPLOAD` 调整）；\n- 文件按上传月份存放到 `assets/media/YYYY-MM/`，重名会自动追加时间戳；\n- 媒体库中每个文件都可以「复制 Markdown」「复制路径」「删除」。\n\n## 修改站点资料\n\n- 「资料与简历」：昵称、状态、Hero 三行大标题、关于我、技能分组、经历、教育、语言；\n- 「荣誉」：奖项 / 里程碑，字段含标题、颁发方、日期、类型、说明、标签、证书图片；\n- 「站点设置」：站点名、标语、GitHub 用户名、仓库展示顺序、页脚说明。\n\n保存后刷新前台页面即可看到变化，无需重启服务。\n\n## 发布与回滚\n\n「发布」面板会展示 `git status` 里的变更文件，填写提交信息后点击「提交并推送」，后台依次执行：\n\n```bash\ngit add -A\ngit commit -m \"<你的提交信息>\"\ngit push\n```\n\n- 推送成功后，GitHub Pages 通常会在 1 分钟内自动完成部署；\n- 如果推送失败，面板会显示完整的错误输出；\n- 在 Windows 上如果遇到 `CRYPT_E_NO_REVOCATION_CHECK`（证书吊销检查失败），服务会自动带上 `GIT_SSL_NO_VERIFY=true` 重试一次，并在日志里注明；\n- 想撤销还没推送的改动：在终端执行 `git restore <文件>` 或 `git checkout -- .`。\n\n## 常见问题\n\n**Q：可以不用编辑器、直接手动改文件吗？**\nA：可以。文章是 `content/posts/*.md`（front matter + Markdown），项目是 `content/projects/*.json`。手动改完后打开编辑器随便保存一次，或者在终端运行 `node server.mjs --reindex` 重建索引即可。\n\n**Q：编辑器会不会被部署到线上？**\nA：`editor.html` 会随仓库发布成一个静态页面，但它的所有操作都依赖本地 `/api/*` 接口；线上没有这些接口，页面会直接提示「请先在本地运行 node server.mjs」。\n\n**Q：为什么端口是 4173？**\nA：只是默认值。可以用 `node server.mjs --port 8080` 或环境变量 `PORT` 修改。",
+  "techDesc": "一个 500 行以内的本地服务，加一个不依赖框架的编辑器前端。",
+  "tech": "## 架构总览\n\n```text\n┌────────────────────────── 浏览器 ──────────────────────────┐\n│  站点页面（index / blog / post / project ...） 只读静态文件   │\n│  editor.html + editor.js   通过 /api/* 读写内容与发布         │\n└───────────────┬────────────────────────────────────────────┘\n                │ HTTP（仅 127.0.0.1）\n┌───────────────▼────────────────────────────────────────────┐\n│ server.mjs（Node 内置模块，无第三方依赖）                     │\n│  ├─ 静态文件托管（含 /editor → editor.html）                 │\n│  ├─ 内容 API：save / delete / profile / resume / awards ...  │\n│  ├─ 索引重建：scan posts/*.md → posts/index.json             │\n│  ├─ 媒体：原始流上传 + 列表 + 删除                            │\n│  └─ 发布：git add → commit → push（失败自动重试）             │\n└───────────────┬────────────────────────────────────────────┘\n                ▼\n       仓库文件（content / assets）+ Git 远端（GitHub Pages）\n```\n\n## 内容模型\n\n### 文章：Markdown + Front Matter\n\n```yaml\n---\ntitle: 标题\nslug: english-slug\ndate: 2026-12-18\nupdated: 2026-12-18\ntags: [\"标签A\", \"标签B\"]\ncover: assets/img/covers/xxx.svg\nexcerpt: 列表页摘要\npinned: false\ndraft: false\n---\n```\n\n保存时服务端负责：校验 slug（小写字母、数字、连字符）、写入 `content/posts/<slug>.md`、重新扫描生成 `content/posts/index.json`（含 `readingTime`）。\n\n### 项目：结构化 JSON\n\n```json\n{\n  \"slug\": \"project-slug\",\n  \"title\": \"项目名\",\n  \"subtitle\": \"一句话介绍\",\n  \"category\": \"微信小程序\",\n  \"featured\": true,\n  \"metrics\": [{ \"value\": \"v6\", \"label\": \"6 轮迭代\" }],\n  \"links\": [{ \"label\": \"GitHub 仓库\", \"url\": \"https://...\" }],\n  \"overview\": \"Markdown 概览\",\n  \"usage\": \"Markdown 使用介绍\",\n  \"tech\": \"Markdown 技术文档\",\n  \"cases\": [{ \"title\": \"案例\", \"desc\": \"Markdown\", \"media\": [{ \"type\": \"video\", \"src\": \"...\", \"poster\": \"...\" }] }]\n}\n```\n\n`content/projects/index.json` 由服务端扫描所有项目 JSON 生成精简索引（不含大段 Markdown），列表页只加载索引，进入详情页才读取完整项目文件。\n\n## API 一览\n\n| 方法 | 路径 | 请求体 | 作用 |\n| --- | --- | --- | --- |\n| GET | `/api/state` | — | 分支、变更文件、最近提交、远端 |\n| GET | `/api/posts` | — | 文章列表（含草稿） |\n| GET | `/api/post?slug=` | — | 单篇文章原文 |\n| POST | `/api/save` | `{ type, slug?, data }` | 保存文章 / 项目 / 资料 / 简历 / 荣誉 / 站点设置 |\n| POST | `/api/delete` | `{ type, slug }` | 删除文章或项目 |\n| POST | `/api/upload?name=` | 文件二进制流 | 上传媒体 |\n| GET | `/api/media` | — | 媒体库列表 |\n| POST | `/api/media/delete` | `{ path }` | 删除媒体文件 |\n| POST | `/api/publish` | `{ message }` | git add / commit / push |\n| GET | `/api/git-log` | — | 最近 10 条提交 |\n\n所有接口都只监听回环地址；`/api/*` 之外的请求按静态文件处理，并禁止访问 `.git` 与 `server.mjs` 等敏感路径。\n\n## 关键实现\n\n### 1. 上传：不做 multipart 解析\n\n前端把 `File` 对象直接作为 `fetch` 的 body，文件名放在查询参数里：\n\n```js\nconst res = await fetch('/api/upload?name=' + encodeURIComponent(file.name), {\n  method: 'POST',\n  body: file,\n});\n```\n\n服务端只需把请求流 pipe 到文件，同时统计字节数并在结束时校验大小：\n\n```js\nconst ws = fs.createWriteStream(finalPath);\nlet size = 0;\nreq.on('data', (chunk) => { size += chunk.length; if (size > MAX_UPLOAD) req.destroy(); });\nreq.pipe(ws);\nws.on('finish', () => json(res, { ok: true, url: relPath, size }));\n```\n\n上传后返回相对路径与 Markdown 片段，编辑器直接插入光标处。\n\n### 2. 索引重建\n\n索引永远从文件派生，不做双向同步，避免状态漂移：\n\n```js\nfunction rebuildPostsIndex() {\n  const dir = path.join(ROOT, 'content/posts');\n  const items = fs.readdirSync(dir).filter((f) => f.endsWith('.md')).map((f) => {\n    const raw = fs.readFileSync(path.join(dir, f), 'utf8');\n    const { data, body } = parseFrontmatter(raw); // 与前端同源的解析规则\n    return {\n      slug: data.slug || f.replace(/\\.md$/, ''),\n      title: data.title || f,\n      date: data.date || '', tags: data.tags || [],\n      cover: data.cover || '', excerpt: data.excerpt || '',\n      pinned: !!data.pinned, draft: !!data.draft,\n      readingTime: readingTime(body),\n    };\n  }).sort((a, b) => String(b.date).localeCompare(String(a.date)));\n  writeFileSync(path.join(dir, 'index.json'), JSON.stringify(items, null, 2));\n}\n```\n\n### 3. 发布与 Windows 证书回退\n\n```js\nfunction git(args, extraEnv = {}) {\n  return spawnSync('git', args, { cwd: ROOT, encoding: 'utf8', env: { ...process.env, GIT_TERMINAL_PROMPT: '0', ...extraEnv } });\n}\n```\n\n- `GIT_TERMINAL_PROMPT=0` 防止凭据缺失时进程挂起等待输入；\n- 推送前检查 `git status --porcelain`，没有变更时只提示「没有需要提交的改动」；\n- 推送失败且错误包含 `CRYPT_E_NO_REVOCATION_CHECK` / `schannel` 时，用 `GIT_SSL_NO_VERIFY=true` 重试一次，并在返回的日志里说明原因。\n\n### 4. 编辑器前端\n\n- 无框架，按面板拆成若干 `render*` 函数 + 一个全局 `state`；\n- 预览直接调用 `MD.render()`，与线上完全同源；\n- Markdown 工具栏通过 `selectionStart / selectionEnd` 包裹或插入片段；\n- 所有保存请求走统一的 `api()` 封装，失败时在右下角 toast 提示具体错误；\n- 顶栏实时显示 `有 N 项改动待推送 / 工作区干净`，避免忘记推送。\n\n## 安全边界\n\n- 服务仅绑定 `127.0.0.1`，不监听局域网地址；\n- 路径参数一律做白名单校验（slug 仅允许 `[a-z0-9-]`，媒体路径必须位于 `assets/media/` 内且扩展名白名单）；\n- 删除媒体只允许删除 `assets/media/` 下的文件；\n- 线上部署的静态站点不包含任何可写的后端接口。\n\n## 已知限制\n\n- 编辑器没有多人协作与登录（定位就是单人本地工具）；\n- 大视频（>100 MB）上传时没有分片与进度条，只显示「上传中」；\n- 不支持定时发布；\n- 文章 slug 修改后旧链接会失效，需要手动维护跳转。",
+  "casesDesc": "真实界面截图与发布流程，看看它在浏览器里的样子。",
+  "cases": [
+    {
+      "title": "编辑器工作台：文章编辑与实时预览",
+      "desc": "左侧是工作区导航与内容列表，中间是元信息表单与 Markdown 正文，右侧是使用线上同一渲染器的实时预览。",
+      "wide": true,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/img/cases/studio-editor.png",
+          "caption": "Studio 编辑器：文章列表与编辑界面（实际运行截图）"
+        }
+      ]
+    },
+    {
+      "title": "从保存到上线：一次完整的发布",
+      "desc": "1. 在编辑器里保存文章 → 服务端写入 `content/posts/<slug>.md` 并重建 `index.json`；\n2. 打开「发布」面板，看到未提交的文件列表；\n3. 填写提交信息，点击「提交并推送」，面板依次输出 `git add` / `commit` / `push` 日志；\n4. GitHub Pages 自动构建，几十秒后线上生效。\n\n```text\n[git] git add -A\n[git] git commit -m \"post: 零依赖静态博客\"\n[git] git push origin main\n → pushed · 3 files changed · 128 insertions(+)\n```",
+      "media": []
+    }
+  ]
+}

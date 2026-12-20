@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studio · 本地写作与发布</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f3f0e9">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/editor.css">
+  <script>(function(){try{var t=localStorage.getItem('ah-theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+</head>
+<body class="ed-body">
+  <div class="ed-app">
+    <!-- 侧栏 -->
+    <aside class="ed-side">
+      <div class="ed-brand">
+        <span class="ed-logo">S</span>
+        <div>
+          <b>Studio</b>
+          <span>本地写作与发布</span>
+        </div>
+      </div>
+      <nav class="ed-nav" id="edNav" aria-label="编辑区导航">
+        <button type="button" data-view="dashboard" class="is-active"><span class="ed-ico">◈</span>总览</button>
+        <button type="button" data-view="posts"><span class="ed-ico">✎</span>文章<em id="navPostCount"></em></button>
+        <button type="button" data-view="projects"><span class="ed-ico">▤</span>项目<em id="navProjectCount"></em></button>
+        <button type="button" data-view="profile"><span class="ed-ico">☺</span>资料与简历</button>
+        <button type="button" data-view="awards"><span class="ed-ico">★</span>荣誉</button>
+        <button type="button" data-view="site"><span class="ed-ico">⚙</span>站点设置</button>
+        <button type="button" data-view="media"><span class="ed-ico">▣</span>媒体库</button>
+        <button type="button" data-view="publish"><span class="ed-ico">⇪</span>发布<em id="navChangeCount"></em></button>
+      </nav>
+      <div class="ed-side-foot">
+        <a href="index.html" target="_blank" rel="noopener">打开网站 ↗</a>
+        <a href="editor.html" id="edReload">刷新编辑器</a>
+        <span class="ed-conn" id="edConnState">连接服务中…</span>
+      </div>
+    </aside>
+
+    <!-- 主区 -->
+    <section class="ed-main">
+      <header class="ed-top">
+        <div class="ed-top-title" id="edTopTitle">总览</div>
+        <div class="ed-top-actions">
+          <span class="ed-dirty" id="edDirty">检查改动中…</span>
+          <button type="button" class="ed-btn ed-btn-ghost" id="edThemeBtn" title="切换浅色 / 深色">◐ 主题</button>
+          <button type="button" class="ed-btn ed-btn-primary" id="edPublishBtn">提交并推送</button>
+        </div>
+      </header>
+      <div class="ed-scroll" id="edBody">
+        <div class="ed-loading">正在加载编辑器…</div>
+      </div>
+    </section>
+  </div>
+
+  <!-- 弹层：媒体选择 / 确认 -->
+  <div class="ed-modal" id="edModal" hidden></div>
+  <!-- 提示 -->
+  <div class="ed-toasts" id="edToasts" aria-live="polite"></div>
+  <!-- 隐藏文件选择器 -->
+  <input type="file" id="edFileInput" hidden multiple accept="image/png,image/jpeg,image/webp,image/gif,image/svg+xml,video/mp4,video/webm,video/quicktime,audio/mpeg,audio/wav,audio/ogg,audio/mp4">
+
+  <script src="assets/js/markdown.js"></script>
+  <script src="assets/js/editor.js"></script>
+</body>
+</html>

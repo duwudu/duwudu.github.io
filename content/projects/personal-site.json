@@ -1,0 +1,96 @@
+{
+  "slug": "personal-site",
+  "title": "个人主页 duwudu.github.io",
+  "subtitle": "原生三件套手写的多页个人站：项目展示、技术博客、在线简历与媒体播放，部署在 GitHub Pages。",
+  "category": "个人站点",
+  "year": "2026",
+  "period": "2026.12 — 至今",
+  "role": "独立开发 · 设计 / 前端 / 内容",
+  "status": "在线运行",
+  "featured": true,
+  "order": 3,
+  "cover": "assets/img/covers/site.svg",
+  "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "GitHub Pages"
+  ],
+  "stack": [
+    "原生 HTML / CSS / JavaScript",
+    "自研 Markdown 渲染器",
+    "Node.js 本地服务",
+    "GitHub Pages"
+  ],
+  "metrics": [
+    {
+      "value": "8",
+      "label": "个页面"
+    },
+    {
+      "value": "0",
+      "label": "个运行时框架"
+    },
+    {
+      "value": "5",
+      "label": "篇原创技术文章"
+    },
+    {
+      "value": "2",
+      "label": "套配色（浅色 / 深色）"
+    }
+  ],
+  "links": [
+    {
+      "label": "在线访问",
+      "url": "https://duwudu.github.io"
+    },
+    {
+      "label": "GitHub 仓库",
+      "url": "https://github.com/duwudu/duwudu.github.io"
+    }
+  ],
+  "overviewDesc": "站点包含什么、信息架构如何组织、有哪些细节。",
+  "overview": "这是你现在正在浏览的站点：**duwudu.github.io**。它同时扮演三个角色：个人名片、项目展厅、技术博客，也是「Studio 编辑器」的运行载体。\n\n## 页面一览\n\n| 页面 | 内容 |\n| --- | --- |\n| 首页 | Hero 自我介绍、精选项目、关于与技能、最新文章、荣誉里程碑、GitHub 仓库 |\n| 项目 | 分类筛选的项目卡片；详情页含「概览 / 使用介绍 / 技术文档 / 案例展示」四个模块 |\n| 博客 | 置顶大卡、标签筛选、关键词搜索；文章页含目录、阅读进度、上下篇 |\n| 荣誉 | 按年度分组的奖项与里程碑，支持证书图片灯箱 |\n| 仓库 | 实时读取 GitHub 公开仓库，接口不可用时自动回退本地快照 |\n| 简历 | 名片式侧栏 + 经历 / 项目 / 教育 / 荣誉 / 技能，支持打印导出 PDF |\n| 编辑器 | 仅本地可用的写作与发布工具（详见「Studio」项目） |\n\n## 设计语言\n\n- **纸张与墨色**：浅色模式是暖调纸底 + 墨色文字，深色模式是墨底 + 暖白文字，朱橙色作为唯一强调色；\n- **编辑感排版**：大号加粗标题 + 衬线斜体点缀 + 等宽字体的编号与元信息，强调「作品集」的阅读节奏；\n- **克制的动效**：滚动渐入、卡片悬浮、Hero 文字逐行升起，全部遵循 `prefers-reduced-motion`；\n- **杂志式页脚**：每个页面底部都有统一的 CTA 与站点导航，深色页脚收束整页。\n\n## 内容与媒体的表达\n\n- 文章支持 **图片灯箱、自动播放控制的视频、音频、表格、代码高亮、提示块（Callout）**；\n- 项目案例支持 **图片画廊 + 视频混合**，宽卡自动跨列；\n- 视频使用原生 `<video controls playsinline preload=\"metadata\">` 并带封面图，文章与项目页中都可直接播放；\n- 全部内容由 `content/` 下的 Markdown 与 JSON 驱动，修改内容不需要碰页面代码。",
+  "usageDesc": "如何本地预览、写作发布，以及把它改造成你自己的站点。",
+  "usage": "## 本地预览\n\n克隆仓库后，用任意静态服务器即可预览；推荐直接用自带的 Node 服务（同时提供编辑器）：\n\n```bash\ngit clone https://github.com/duwudu/duwudu.github.io.git\ncd duwudu.github.io\nnode server.mjs\n# 站点  http://127.0.0.1:4173/\n# 编辑器 http://127.0.0.1:4173/editor\n```\n\n## 写作与发布\n\n1. 打开 `/editor`，在「文章」「项目」「资料与简历」「荣誉」里编辑内容；\n2. 图片与视频拖进编辑器即可上传到 `assets/media/`；\n3. 在「发布」面板填写提交信息，点击「提交并推送」，GitHub Pages 自动部署。\n\n不启动编辑器时，也可以直接手写文件：\n\n- 文章：`content/posts/<slug>.md`（带 front matter），改完运行 `node server.mjs --reindex` 重建索引；\n- 项目：`content/projects/<slug>.json`；\n- 个人资料 / 简历 / 荣誉 / 站点设置：`content/*.json`。\n\n## 部署到 GitHub Pages\n\n1. 仓库命名为 `<用户名>.github.io`（用户站）或任意名字（项目站，页面链接需改成相对路径）；\n2. Settings → Pages → Source 选择 `main` 分支根目录；\n3. 推送后 1 分钟左右生效，无需任何构建步骤或 GitHub Actions。\n\n## 改造成你自己的站点\n\n- 改 `content/site.json`：站点名、GitHub 用户名、仓库排序、页脚说明；\n- 改 `content/profile.json`：Hero 标题、简介、技能、统计数字；\n- 替换 `assets/img/avatar.svg` 与 `assets/img/covers/` 里的封面（`node tools/gen-art.mjs` 可重新生成示例封面）；\n- 清空 `content/posts/`、`content/projects/` 里的示例内容，换成你自己的；\n- 所有页面与 Markdown 使用相对路径，放在子目录或自定义域名下也能正常工作。\n\n> [!TIP]\n> 站点不依赖任何第三方字体、CDN 或分析脚本，国内访问时不会因为外部资源加载缓慢而白屏。",
+  "techDesc": "多页静态架构、设计系统、渲染管线与性能取舍。",
+  "tech": "## 整体架构\n\n```text\ncontent/*.json + content/posts/*.md + content/projects/*.json\n        │ fetch（静态文件即可，无需构建）\n        ▼\n各页面脚本（assets/js/pages/*.js）\n        │\n        ├── site.js      公共布局 / 主题 / 卡片组件 / 灯箱 / 滚动动效\n        ├── markdown.js  零依赖 Markdown 渲染器（+ 代码高亮 / TOC）\n        └── github.js    GitHub 仓库数据（实时 API + 本地快照兜底）\n\nassets/css/style.css   全站设计系统（CSS 变量 + 浅色 / 深色 + 响应式 + 打印）\n```\n\n每个 HTML 页面只包含页面骨架与首屏兜底内容，具体数据在运行时按需拉取。没有打包器、没有运行时框架、没有外部字体，首屏只需要 HTML + 一个 CSS + 三个小脚本。\n\n## 为什么是多页而不是单页应用\n\n- GitHub Pages 场景下，多页的每个页面都可以被直接分享、被搜索引擎收录，不需要配置路由重写；\n- 每次只加载当前页面需要的脚本，文章页不会带着首页的逻辑；\n- 静态 HTML 本身就提供了首屏内容与布局，JS 失效时仍然可读。\n\n代价是导航与页脚需要在每个页面重复吗？不——`site.js` 在启动时根据 `data-page` 注入统一的 Header 与 Footer，导航项高亮自动完成，改一次导航全站生效。\n\n## 主题系统\n\n所有颜色、圆角、阴影、字体都由 CSS 变量驱动，切换主题只需改 `<html data-theme>`：\n\n```css\n:root {\n  --bg: #f3f0e9; --ink: #15171c; --accent: #ff5a1f;\n  --card: #fbf9f4; --line: rgba(21, 23, 28, 0.13);\n  --font-sans: \"Inter\", \"PingFang SC\", \"Microsoft YaHei\", system-ui, sans-serif;\n}\n[data-theme=\"dark\"] {\n  --bg: #0d0f14; --ink: #f1efe9; --accent: #ff6b35;\n}\n```\n\n- 首次访问跟随系统 `prefers-color-scheme`，手动切换后写入 `localStorage`；\n- `<head>` 里有一段内联脚本在样式表之前设置主题，避免刷新时闪烁；\n- 所有组件只引用变量，因此深色模式不需要单独写一套样式；\n- 打印样式单独收束为黑白简历版式。\n\n## 渲染管线\n\n1. 页面脚本 `Site.ready.then(...)` 等待站点配置与个人资料加载完成；\n2. 并行拉取所需索引：`posts/index.json`、`projects/index.json`、`awards.json`；\n3. 用模板字符串拼出卡片与列表，统一通过 `Site.esc()` 转义；\n4. 详情页再按 slug 拉取完整内容：文章是 `.md` 文本（`MD.parseFrontmatter` + `MD.render`），项目是 `.json`；\n5. 注入后调用 `Site.observeReveal()`，让新节点接入 `IntersectionObserver` 渐入动画；\n6. 所有列表都有加载骨架与空状态，接口失败时显示明确的错误提示而不是白屏。\n\n## 媒体播放设计\n\nMarkdown 里只需写一行：\n\n```markdown\n![解馋罐头功能演示](assets/media/takeout-demo.mp4 \"assets/media/takeout-demo-poster.jpg\")\n```\n\n渲染器按扩展名识别为视频，输出：\n\n```html\n<figure class=\"md-figure md-video\">\n  <div class=\"media-frame\">\n    <video controls playsinline preload=\"metadata\" poster=\"assets/media/takeout-demo-poster.jpg\">\n      <source src=\"assets/media/takeout-demo.mp4\" type=\"video/mp4\">\n    </video>\n  </div>\n  <figcaption>解馋罐头功能演示</figcaption>\n</figure>\n```\n\n- `preload=\"metadata\"` 只预加载首帧与时长，不拖慢文章首屏；\n- 图片统一包一层 `.lightbox-link`，点击打开全屏灯箱，支持说明文字与 Esc 关闭；\n- 同一个 Markdown 文件在编辑器预览与线上页面渲染结果一致。\n\n## 性能与可访问性\n\n- 零第三方请求：没有字体 CDN、没有统计脚本、没有图标库（图标是内联 SVG path）；\n- 图片 `loading=\"lazy\" decoding=\"async\"`，封面用 SVG 矢量，体积通常 3–8 KB；\n- 语义化标签 + 键盘可达：灯箱、菜单、按钮都有 `aria-label` 与焦点样式；\n- 尊重 `prefers-reduced-motion`：关闭滚动动画与平滑滚动；\n- 移动端断点 1080 / 920 / 680 三档，导航在 920px 以下收为抽屉菜单。\n\n## 目录结构\n\n```text\n├── index.html  projects.html  project.html  blog.html  post.html\n├── awards.html  repos.html  resume.html  editor.html\n├── assets/\n│   ├── css/{style.css, editor.css}\n│   ├── js/{site.js, markdown.js, github.js, editor.js}\n│   ├── js/pages/{home, projects, project, blog, post, awards, repos, resume}.js\n│   ├── img/{avatar.svg, favicon.svg, covers/, cases/}\n│   └── media/\n├── content/{site, profile, resume, awards, repos}.json\n├── content/posts/*.md + index.json\n├── content/projects/*.json + index.json\n├── server.mjs\n└── tools/{gen-art.mjs, gen-demo-video.py}\n```",
+  "casesDesc": "真实页面截图，桌面端浅色 / 深色与移动端。",
+  "cases": [
+    {
+      "title": "首页：Hero、精选项目与最新文章",
+      "desc": "桌面端浅色模式。左侧是逐行升起的 Hero 标题与核心数据，右侧是带状态标签的头像卡片；向下依次是精选项目、关于与技能、最新文章、荣誉和仓库。",
+      "wide": true,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/img/cases/site-home.png",
+          "caption": "首页桌面端（实际运行截图）"
+        }
+      ]
+    },
+    {
+      "title": "项目详情：四个展示模块",
+      "desc": "项目页顶部是封面与元信息，下面用吸顶子导航切换「概览 / 使用介绍 / 技术文档 / 案例展示」，技术文档带悬浮目录与滚动高亮。",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/img/cases/site-project.png",
+          "caption": "项目详情页（实际运行截图）"
+        }
+      ]
+    },
+    {
+      "title": "文章页：目录、阅读进度与视频",
+      "desc": "长文排版：右侧目录随滚动高亮，顶部有阅读进度条，正文里的图片可点开灯箱、视频可直接播放。",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/img/cases/site-post.png",
+          "caption": "文章详情页（实际运行截图）"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 940" width="800" height="940" role="img" aria-label="Ai Hao 的头像">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c212c"/><stop offset="0.55" stop-color="#12151d"/><stop offset="1" stop-color="#0a0c11"/></linearGradient>
+    <radialGradient id="aorange" cx="0.78" cy="0.2" r="0.62"><stop offset="0" stop-color="#ff6a2b"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ablue" cx="0.1" cy="0.92" r="0.6"><stop offset="0" stop-color="#2a55ff" stop-opacity="0.62"/><stop offset="1" stop-color="#2a55ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="aring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a5c"/><stop offset="1" stop-color="#ff5a1f"/></linearGradient>
+  </defs>
+  <rect width="800" height="940" fill="url(#abg)"/>
+  <rect width="800" height="940" fill="url(#aorange)"/>
+  <rect width="800" height="940" fill="url(#ablue)"/>
+  <g stroke="#ffffff" stroke-width="1" opacity="0.06">
+    <line x1="0" y1="235" x2="800" y2="235"/><line x1="0" y1="470" x2="800" y2="470"/><line x1="0" y1="705" x2="800" y2="705"/>
+    <line x1="200" y1="0" x2="200" y2="940"/><line x1="400" y1="0" x2="400" y2="940"/><line x1="600" y1="0" x2="600" y2="940"/>
+  </g>
+  <circle cx="560" cy="250" r="268" fill="none" stroke="url(#aring)" stroke-width="46" opacity="0.95"/>
+  <circle cx="560" cy="250" r="312" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="2 14" stroke-linecap="round" opacity="0.45"/>
+  <text x="86" y="560" font-family="Georgia,'Times New Roman','Songti SC','SimSun',serif" font-style="italic" font-weight="700" font-size="330" fill="#f3efe6" letter-spacing="-14">AH</text>
+  <text x="96" y="640" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="26" letter-spacing="8" fill="#ffb38a">AI HAO</text>
+  <text x="96" y="684" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="21" letter-spacing="4" fill="#8f96a8">INDEPENDENT DEVELOPER</text>
+  <g transform="translate(96 760)">
+    <rect x="0" y="0" width="336" height="62" rx="31" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.18)"/>
+    <circle cx="34" cy="31" r="7" fill="#3ddc97"/>
+    <text x="54" y="39" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="20" fill="#e9e6df">OPEN TO WORK · 2026</text>
+  </g>
+  <g transform="translate(620 812)" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="19" fill="#8f96a8" text-anchor="end">
+    <text x="0" y="0">github.com/duwudu</text>
+  </g>
+</svg>

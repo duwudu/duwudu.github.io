@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+  <defs><linearGradient id="bgv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a33"/><stop offset="1" stop-color="#ff5a1f"/></linearGradient></defs>
+  <rect width="1200" height="750" fill="url(#bgv)"/>
+  
+  <g fill="#16181d" opacity="0.3"><circle cx="880" cy="560" r="3"/><circle cx="880" cy="584" r="3"/><circle cx="880" cy="608" r="3"/><circle cx="880" cy="632" r="3"/><circle cx="904" cy="560" r="3"/><circle cx="904" cy="584" r="3"/><circle cx="904" cy="608" r="3"/><circle cx="904" cy="632" r="3"/><circle cx="928" cy="560" r="3"/><circle cx="928" cy="584" r="3"/><circle cx="928" cy="608" r="3"/><circle cx="928" cy="632" r="3"/><circle cx="952" cy="560" r="3"/><circle cx="952" cy="584" r="3"/><circle cx="952" cy="608" r="3"/><circle cx="952" cy="632" r="3"/><circle cx="976" cy="560" r="3"/><circle cx="976" cy="584" r="3"/><circle cx="976" cy="608" r="3"/><circle cx="976" cy="632" r="3"/><circle cx="1000" cy="560" r="3"/><circle cx="1000" cy="584" r="3"/><circle cx="1000" cy="608" r="3"/><circle cx="1000" cy="632" r="3"/><circle cx="1024" cy="560" r="3"/><circle cx="1024" cy="584" r="3"/><circle cx="1024" cy="608" r="3"/><circle cx="1024" cy="632" r="3"/><circle cx="1048" cy="560" r="3"/><circle cx="1048" cy="584" r="3"/><circle cx="1048" cy="608" r="3"/><circle cx="1048" cy="632" r="3"/><circle cx="1072" cy="560" r="3"/><circle cx="1072" cy="584" r="3"/><circle cx="1072" cy="608" r="3"/><circle cx="1072" cy="632" r="3"/><circle cx="1096" cy="560" r="3"/><circle cx="1096" cy="584" r="3"/><circle cx="1096" cy="608" r="3"/><circle cx="1096" cy="632" r="3"/><circle cx="1120" cy="560" r="3"/><circle cx="1120" cy="584" r="3"/><circle cx="1120" cy="608" r="3"/><circle cx="1120" cy="632" r="3"/><circle cx="1144" cy="560" r="3"/><circle cx="1144" cy="584" r="3"/><circle cx="1144" cy="608" r="3"/><circle cx="1144" cy="632" r="3"/></g>
+  <text x="600" y="560" text-anchor="middle" font-family="Georgia,'Times New Roman','Songti SC','SimSun',serif" font-style="italic" font-size="420" font-weight="700" fill="#16181d" letter-spacing="-12">v6</text>
+  <text x="76" y="96" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="21" letter-spacing="5" fill="#16181d">ITERATION NOTES — 2026.11</text>
+  <text x="76" y="196" font-family="'Inter','PingFang SC','Microsoft YaHei','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="70" font-weight="900" fill="#16181d">第四轮优化复盘</text>
+  <text x="76" y="252" font-family="'Inter','PingFang SC','Microsoft YaHei','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="600" fill="#16181d" opacity="0.78">四个细节，把体验拉回正轨</text>
+  <g font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="21" fill="#16181d">
+    <rect x="76" y="652" width="238" height="52" rx="26" fill="#16181d"/><text x="195" y="686" text-anchor="middle" fill="#ffb38a">01 口味联动</text>
+    <rect x="330" y="652" width="238" height="52" rx="26" fill="#16181d"/><text x="449" y="686" text-anchor="middle" fill="#ffb38a">02 奖牌弹窗</text>
+    <rect x="584" y="652" width="238" height="52" rx="26" fill="#16181d"/><text x="703" y="686" text-anchor="middle" fill="#ffb38a">03 侧栏选餐</text>
+    <rect x="838" y="652" width="238" height="52" rx="26" fill="#f3efe6"/><text x="957" y="686" text-anchor="middle" fill="#16181d">04 滚动修复</text>
+  </g>
+
+</svg>

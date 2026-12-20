@@ -1,0 +1,113 @@
+[
+  {
+    "slug": "takeout-craving-blocker",
+    "title": "解馋罐头",
+    "subtitle": "用沉浸式「假下单」化解点外卖冲动的微信小程序 —— 零真实支付、零真实下单，只帮你把冲动消化在付款之前。",
+    "category": "微信小程序",
+    "year": "2026",
+    "period": "2026.04 — 2026.11",
+    "role": "独立开发 · 产品定义 / 交互设计 / 前端 / 测试",
+    "status": "v6 · 已开源",
+    "featured": true,
+    "order": 1,
+    "cover": "assets/img/covers/takeout.svg",
+    "tags": [
+      "微信小程序",
+      "云开发",
+      "JavaScript",
+      "产品设计"
+    ],
+    "metrics": [
+      {
+        "value": "v6",
+        "label": "完成 6 轮产品迭代"
+      },
+      {
+        "value": "16",
+        "label": "道菜品与完整规格体系"
+      },
+      {
+        "value": "138",
+        "label": "条断言全部通过"
+      },
+      {
+        "value": "0",
+        "label": "真实支付与真实下单"
+      }
+    ]
+  },
+  {
+    "slug": "studio-editor",
+    "title": "Studio · 本地写作与发布工具",
+    "subtitle": "零依赖的浏览器编辑器：写 Markdown、管项目、传图片视频，一键提交并推送到 GitHub Pages。",
+    "category": "开源工具",
+    "year": "2026",
+    "period": "2026.12",
+    "role": "独立开发 · 工具设计 / Node.js / 前端",
+    "status": "已上线 · 随站点开源",
+    "featured": true,
+    "order": 2,
+    "cover": "assets/img/covers/studio.svg",
+    "tags": [
+      "Node.js",
+      "Markdown",
+      "开源",
+      "效率工具"
+    ],
+    "metrics": [
+      {
+        "value": "0",
+        "label": "个 npm 依赖"
+      },
+      {
+        "value": "9",
+        "label": "类管理面板"
+      },
+      {
+        "value": "1",
+        "label": "键提交并推送"
+      },
+      {
+        "value": "12",
+        "label": "个本地 API"
+      }
+    ]
+  },
+  {
+    "slug": "personal-site",
+    "title": "个人主页 duwudu.github.io",
+    "subtitle": "原生三件套手写的多页个人站：项目展示、技术博客、在线简历与媒体播放，部署在 GitHub Pages。",
+    "category": "个人站点",
+    "year": "2026",
+    "period": "2026.12 — 至今",
+    "role": "独立开发 · 设计 / 前端 / 内容",
+    "status": "在线运行",
+    "featured": true,
+    "order": 3,
+    "cover": "assets/img/covers/site.svg",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "GitHub Pages"
+    ],
+    "metrics": [
+      {
+        "value": "8",
+        "label": "个页面"
+      },
+      {
+        "value": "0",
+        "label": "个运行时框架"
+      },
+      {
+        "value": "5",
+        "label": "篇原创技术文章"
+      },
+      {
+        "value": "2",
+        "label": "套配色（浅色 / 深色）"
+      }
+    ]
+  }
+]
